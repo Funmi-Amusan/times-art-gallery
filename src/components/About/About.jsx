@@ -13,22 +13,22 @@ gsap.registerPlugin(ScrollTrigger);
 const services = [
   {
     title: "Painting & mixed media",
-    image: "/images/imga.jpg",
+    image: "/images/acrylic/img1.png",
     alt: "Paintings and mixed media artworks",
   },
   {
     title: "Sculpture & installation",
-    image: "/images/img2.jpg",
+    image: "/images/furniture/img1.png",
     alt: "Sculpture and installation artworks",
   },
   {
     title: "Textiles & adire",
-    image: "/images/img3.jpg",
+    image: "/images/fabrics/img1.png",
     alt: "Textiles and adire fabric works",
   },
   {
     title: "Photography & moving image",
-    image: "/images/img5.jpg",
+    image: "/images/nature/img1.png",
     alt: "Photography and moving image pieces",
   },
   {
@@ -98,7 +98,7 @@ export default function About() {
 
               <div className="about-services-left-copy">
                 <div className="about-services-image">
-                  <img src="/images/img4.jpg" alt="" />
+                  <img src="/images/museum.png" alt="" />
                 </div>
 
                 <p className="about-services-copy">

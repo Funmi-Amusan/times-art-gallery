@@ -222,7 +222,7 @@ div.pin-spacer:has(> .report-section) {
   right: 10%;
 }
 
-.report-compass {
+.report-clock {
   grid-area: 1 / 1 / -1 / -1;
   width: 70vmin;
   height: 70vmin;
@@ -301,7 +301,7 @@ div.pin-spacer:has(> .report-section) {
     display: none;
   }
 
-  .report-compass {
+  .report-clock {
     width: 90vmin;
     height: 90vmin;
   }

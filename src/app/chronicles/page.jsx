@@ -12,85 +12,45 @@ gsap.registerPlugin(Observer, SplitText);
 
 const chronicles = [
   {
-    subtitle: "Adire",
+    subtitle: "furniture",
     title: "Cloth of the Deep Blue",
-    image: "/images/img1.jpg",
+    image: "/images/furniture/img1.png",
     tags: ["Indigo", "Hand-dyed", "Ìbàdàn"],
     location: "Ìbàdàn, Oyo State",
     year: "c. 1920",
   },
   {
-    subtitle: "Ifẹ̀ Bronze",
+    subtitle: "fabric",
     title: "Head of a King",
-    image: "/images/img2.jpg",
+    image: "/images/fabrics/img2.png",
     tags: ["Lost-wax", "Terracotta", "Ifẹ̀"],
     location: "Ilé-Ifẹ̀, Osun State",
     year: "c. 12th Century",
   },
   {
-    subtitle: "Gelede",
+    subtitle: "acrylic",
     title: "The Mother's Mask",
-    image: "/images/img3.jpg",
+    image: "/images/nature/img3.png",
     tags: ["Carved Wood", "Painted", "Ceremonial"],
     location: "Ìgbèsà, Ogun State",
     year: "c. 1940",
   },
   {
-    subtitle: "Àṣà",
+    subtitle: "abstract",
     title: "Kite of the Ancestors",
-    image: "/images/img4.jpg",
+    image: "/images/abstract/img1.png",
     tags: ["Mixed Media", "Found Objects", "Spiritual"],
     location: "Lagos Island, Lagos State",
     year: "c. 1975",
   },
   {
-    subtitle: "Ògún",
+    subtitle: "nature",
     title: "Iron Songs of War",
-    image: "/images/img5.jpg",
+    image: "/images/acrylic/img1.png",
     tags: ["Wrought Iron", "Forged", "Abẹokuta"],
     location: "Abẹòkuta, Ogun State",
     year: "c. 1955",
-  },
-  {
-    subtitle: "Egungun",
-    title: "The Living Ancestor",
-    image: "/images/img6.jpg",
-    tags: ["Textile", "Embroidered", "Masquerade"],
-    location: "Oyó, Oyo State",
-    year: "c. 1890",
-  },
-  {
-    subtitle: "Sango",
-    title: "Thunder in Still Life",
-    image: "/images/img7.jpg",
-    tags: ["Oil on Canvas", "Spiritual", "Oyó"],
-    location: "Oyó, Oyo State",
-    year: "c. 1962",
-  },
-  {
-    subtitle: "Osun",
-    title: "River That Remembers",
-    image: "/images/img8.jpg",
-    tags: ["Brass", "Riverstone", "Ọṣogbo"],
-    location: "Ọṣogbo, Osun State",
-    year: "c. 1935",
-  },
-  {
-    subtitle: "Orí",
-    title: "The Sacred Head",
-    image: "/images/img9.jpg",
-    tags: ["Terracotta", "Beaded", "Ancestral"],
-    location: "Ilé-Ifẹ̀, Osun State",
-    year: "c. 1200",
-  },
-  {
-    subtitle: "Agbádá",
-    title: "The Cloth That Speaks",
-    image: "/images/img10.jpg",
-    tags: ["Embroidery", "Silk", "Yoruba Court"],
-    location: "Ìbàdàn, Oyo State",
-    year: "c. 1910",
-  },
+  }
 ];
 
 function preloadImages(sources) {
@@ -439,7 +399,7 @@ export default function ChroniclesPage() {
               <p className="mono chronicles-slide-year">{item.year}</p>
               <div className="chronicles-slide-title-block">
                 <h1 className="subheader">{item.subtitle}</h1>
-                <ChroniclesTitleLink href="/report" title={item.title} />
+                <ChroniclesTitleLink href={`/${item.subtitle}`} title={item.title} />
               </div>
               <div className="chronicles-slide-footer">
                 <p className="mono sm">{item.location}</p>

@@ -44,6 +44,15 @@
   color: var(--base-300);
 }
 
+.hero-header .hero-title-main {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.15em;
+}
+
 .hero-footer {
   display: flex;
   justify-content: space-between;

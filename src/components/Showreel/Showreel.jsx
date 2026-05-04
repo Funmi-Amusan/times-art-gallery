@@ -167,7 +167,7 @@ export default function Showreel() {
 
       <div className="container">
         <div className="showreel-visual">
-          <img src="/images/img8.jpg" alt="" />
+          <img src="/images/museum.png" alt="" />
 
           <div className="showreel-marquee-container">
             <div className="showreel-marquee">

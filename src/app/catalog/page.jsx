@@ -7,7 +7,7 @@ import Copy from "@/components/Copy/Copy";
 import "./catalog.css";
 
 const images = [
-  "/catalog/img1.jpg",
+  "/catalog/img1.png",
   "/catalog/img2.jpg",
   "/catalog/img3.jpg",
   "/catalog/img4.jpg",

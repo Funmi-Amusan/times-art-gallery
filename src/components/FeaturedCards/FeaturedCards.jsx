@@ -15,27 +15,27 @@ const FEATURED_CARDS_DATA = [
   {
     subtitle: "Adire",
     title: "Indigo memory, folded in cloth",
-    image: "/images/img1.jpg",
+    image: "/images/fabrics/img1.png",
   },
   {
     subtitle: "Ifẹ̀ bronze",
     title: "A crown of breath and metal",
-    image: "/images/img2.jpg",
+    image: "/images/furniture/img2.png",
   },
   {
     subtitle: "Gelede",
     title: "The mothers’ gaze, carved in mercy",
-    image: "/images/img3.jpg",
+    image: "/images/nature/img3.png",
   },
-  {
-    subtitle: "Àṣà",
-    title: "What rises when the spirit calls",
-    image: "/images/img4.jpg",
-  },
+  // {
+  //   subtitle: "Àṣà",
+  //   title: "What rises when the spirit calls",
+  //   image: "/images/abstract/img1.png",
+  // },
   {
     subtitle: "Ògún",
     title: "Iron that remembers the forge",
-    image: "/images/img5.jpg",
+    image: "/images/acrylic/img1.png",
   },
 ];
 

@@ -19,14 +19,17 @@ export default function Home() {
 
       <section className="hero">
         <div className="hero-img">
-          <img src="/images/img2.jpg" alt="" />
+          <img src="/images/hero.png" alt="" />
         </div>
 
         <div className="container">
           <div className="hero-header">
             <Copy animateOnScroll={false} delay={heroDelay}>
               <h1 className="subheader">Oríkì</h1>
-              <h1>Art Gallery</h1>
+              <h1 className="hero-title-main">
+                <span>Art</span>
+                <span>Gallery</span>
+              </h1>
             </Copy>
           </div>
 
