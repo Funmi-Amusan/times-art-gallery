@@ -13,7 +13,7 @@ export default function ShowreelHeader() {
         x="28"
         y="468"
         fontFamily="Bellefair, serif"
-        fontSize="490"
+        fontSize="700"
         fill="#CCC6B8"
       >
         TIMES

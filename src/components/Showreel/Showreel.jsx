@@ -172,14 +172,14 @@ export default function Showreel() {
           <div className="showreel-marquee-container">
             <div className="showreel-marquee">
               <div className="showreel-marquee-track">
-                <p className="sm">TIMES Art Gallery</p>
-                <p className="sm">TIMES Art Gallery</p>
-                <p className="sm">TIMES Art Gallery</p>
-                <p className="sm">TIMES Art Gallery</p>
-                <p className="sm">TIMES Art Gallery</p>
-                <p className="sm">TIMES Art Gallery</p>
-                <p className="sm">TIMES Art Gallery</p>
-                <p className="sm">TIMES Art Gallery</p>
+                <p className="sm">Times Art Gallery</p>
+                <p className="sm">Times Art Gallery</p>
+                <p className="sm">Times Art Gallery</p>
+                <p className="sm">Times Art Gallery</p>
+                <p className="sm">Times Art Gallery</p>
+                <p className="sm">Times Art Gallery</p>
+                <p className="sm">Times Art Gallery</p>
+                <p className="sm">Times Art Gallery</p>
               </div>
             </div>
           </div>

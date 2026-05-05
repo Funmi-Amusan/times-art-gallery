@@ -20,15 +20,15 @@ const MENU_PRIMARY_LINKS = [
 ];
 
 const MENU_FOOTER_LINKS_LEFT = [
-  { href: "https://www.instagram.com/codegridweb", label: "Instagram" },
-  { href: "https://x.com/codegridweb", label: "X / Twitter" },
-  { href: "https://discord.com/invite/B8B9MXxuSS", label: "Discord" },
+  { href: "https://www.instagram.com/timesartgallery", label: "Instagram" },
+  { href: "https://x.com/timesartgallery", label: "X / Twitter" },
+  { href: "https://discord.com/invite/timesartgallery", label: "Discord" },
 ];
 
 const MENU_FOOTER_LINKS_RIGHT = [
-  { href: "https://vimeo.com/codegrid", label: "Vimeo" },
-  { href: "https://www.youtube.com/@codegrid", label: "YouTube" },
-  { href: "mailto:contact@codegrid.com", label: "Email" },
+  { href: "https://vimeo.com/timesartgallery", label: "Vimeo" },
+  { href: "https://www.youtube.com/@timesartgallery", label: "YouTube" },
+  { href: "mailto:contact@timesartgallery.com", label: "Email" },
 ];
 
 function MenuLineLink({ href, label, className = "", onClick }) {

@@ -161,8 +161,8 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p className="sm">&copy; TIMES Art Gallery</p>
-          <p className="sm">Built by Codegrid</p>
+          <p className="sm">&copy; Times Art Gallery</p>
+          <p className="sm">Built by Funmilayo Amusan</p>
         </div>
       </div>
     </footer>

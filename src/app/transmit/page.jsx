@@ -13,7 +13,7 @@ gsap.registerPlugin(ScrollTrigger);
 const transmitCards = [
   {
     id: "transmit-card-1",
-    image: "/transmit/transmit-card-1.jpg",
+    image: "/transmit/transmit-card-1.png",
     index: "01",
     label: "A word in passing",
     value: "hello@timesartgallery.com",
@@ -22,7 +22,7 @@ const transmitCards = [
   },
   {
     id: "transmit-card-2",
-    image: "/transmit/transmit-card-2.jpg",
+    image: "/transmit/transmit-card-2.png",
     index: "02",
     label: "Beside the curators",
     value: "curator@timesartgallery.com",
@@ -31,7 +31,7 @@ const transmitCards = [
   },
   {
     id: "transmit-card-3",
-    image: "/transmit/transmit-card-3.jpg",
+    image: "/transmit/transmit-card-3.png",
     index: "03",
     label: "Gatherings & young eyes",
     value: "events@timesartgallery.com",

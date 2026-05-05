@@ -7,5 +7,5 @@ export const metadata = {
 };
 
 export default function AbstractReportPage() {
-  return <FieldReport variant="abstract" />;
+  return <FieldReport variant="nature" />;
 }

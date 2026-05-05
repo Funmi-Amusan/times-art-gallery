@@ -13,13 +13,13 @@
 
 /** @type {Record<string, ReportVariant>} */
 const REPORT_VARIANTS = {
-  abstract: {
-    slug: "abstract",
+  nature: {
+    slug: "nature",
     hero: {
-      image: "/images/abstract/img1.png",
-      imageAlt: "Abstract study — TIMES",
+      image: "/images/nature/img1.png",
+      imageAlt: "Nature study — TIMES",
       subheader: "Collection",
-      title: "Abstract",
+      title: "Nature",
       metaLeft: ["Lagos,", "Studio wing"],
       metaRight: ["2024", "Curated series"],
     },
@@ -40,11 +40,9 @@ const REPORT_VARIANTS = {
       ctaLabel: "Walk the collection",
     },
     layers: [
-      { src: "/images/abstract/img1.png", compassRotation: 0 },
-      { src: "/images/abstract/img2.png", compassRotation: 72 },
-      { src: "/images/abstract/img1.png", compassRotation: -24 },
-      { src: "/images/nature/img1.jpg", compassRotation: 96 },
-      { src: "/images/nature/img2.jpg", compassRotation: 118 },
+      { src: "/images/nature/img1.png", compassRotation: 0 },
+      { src: "/images/nature/img2.png", compassRotation: 72 },
+      { src: "/images/nature/img3.png", compassRotation: -24 },
     ],
     dataBlocks: [
       [

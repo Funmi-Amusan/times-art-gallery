@@ -7,16 +7,22 @@ import Copy from "@/components/Copy/Copy";
 import "./catalog.css";
 
 const images = [
-  "/catalog/img1.png",
-  "/catalog/img2.jpg",
-  "/catalog/img3.jpg",
-  "/catalog/img4.jpg",
-  "/catalog/img5.jpg",
-  "/catalog/img6.jpg",
-  "/catalog/img7.jpg",
-  "/catalog/img8.jpg",
-  "/catalog/img9.jpg",
-  "/catalog/img10.jpg",
+  "/images/acrylic/img1.png",
+  "/images/acrylic/img2.png",
+  "/images/acrylic/img3.png",
+  "/images/fabrics/img1.png",
+  "/images/fabrics/img2.png",
+  "/images/fabrics/img3.png",
+  "/images/nature/img1.png",
+  "/images/nature/img2.png",
+  "/images/nature/img3.png",
+  "/images/fabrics/img4.png",
+  "/images/furniture/img1.png",
+  "/images/furniture/img2.png",
+  "/images/furniture/img3.png",
+  "/images/img1.jpg",
+  "/images/img2.jpg",
+  "/images/img3.jpg",
 ];
 
 const catalogParams = {
