@@ -176,7 +176,7 @@ export default function Menu() {
 
         <aside id="main-menu-panel" className="menu-panel">
           <div className="menu-panel-top">
-            <p className="mono sm">Oríkì Art Gallery</p>
+            <p className="mono sm">TIMES Art Gallery</p>
           </div>
 
           <nav className="menu-panel-nav" aria-label="Main pages">

@@ -16,7 +16,7 @@ export default function ShowreelHeader() {
         fontSize="490"
         fill="#CCC6B8"
       >
-        Oríkì
+        TIMES
       </text>
     </svg>
   );

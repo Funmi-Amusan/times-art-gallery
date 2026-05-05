@@ -411,7 +411,7 @@ export default function ChroniclesPage() {
                   ))}
                 </div>
                 <p className="mono sm chronicles-slide-counter">
-                  ORK {String(i + 1).padStart(2, "0")} / {chroniclesTotal}
+                  TMS {String(i + 1).padStart(2, "0")} / {chroniclesTotal}
                 </p>
               </div>
             </div>

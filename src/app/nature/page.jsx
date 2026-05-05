@@ -1,9 +1,9 @@
 import FieldReport from "@/components/FieldReport/FieldReport";
 
 export const metadata = {
-  title: "Abstract | In focus | Oríkì Art Gallery",
+  title: "Abstract | In focus | TIMES Art Gallery",
   description:
-    "Field report for the Abstract collection — Oríkì Art Gallery, Lagos.",
+    "Field report for the Abstract collection — TIMES Art Gallery, Lagos.",
 };
 
 export default function AbstractReportPage() {

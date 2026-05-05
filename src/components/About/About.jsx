@@ -17,24 +17,24 @@ const services = [
     alt: "Paintings and mixed media artworks",
   },
   {
+    title: "Textiles & fiber",
+    image: "/images/fabrics/img1.png",
+    alt: "Textile and fiber art works",
+  },
+  {
     title: "Sculpture & installation",
-    image: "/images/furniture/img1.png",
+    image: "/images/furniture/img2.png",
     alt: "Sculpture and installation artworks",
   },
   {
-    title: "Textiles & adire",
-    image: "/images/fabrics/img1.png",
-    alt: "Textiles and adire fabric works",
+    title: "Furniture & design objects",
+    image: "/images/furniture/img1.png",
+    alt: "Furniture and design objects",
   },
   {
     title: "Photography & moving image",
     image: "/images/nature/img1.png",
     alt: "Photography and moving image pieces",
-  },
-  {
-    title: "Oríkì, song & spoken word",
-    image: "/images/img6.jpg",
-    alt: "Oriki, song, and spoken word performances",
   },
   {
     title: "Stewardship & conservation",
@@ -80,7 +80,8 @@ export default function About() {
 
             <Copy splitType="words">
               <h5 className="v2 about-title">
-                A living sanctuary dedicated to the stories, symbols, and souls of Yoruba art.
+                A Lagos gallery for art across painting, textile, sculpture, furniture, and the
+                spaces between.
               </h5>
             </Copy>
           </div>
@@ -90,7 +91,7 @@ export default function About() {
               <div className="about-services-left-header">
                 <Copy splitType="words">
                   <h6 className="v2">
-                    We hold Yoruba artistry the way a family holds a name: with
+                    We hold artists and objects the way a city holds its rooms: with
                     tenderness, rigour, and pride.
                   </h6>
                 </Copy>
@@ -102,10 +103,10 @@ export default function About() {
                 </div>
 
                 <p className="about-services-copy">
-                  From palace courts to market squares, from sacred groves to
-                  city studios—each piece carries the warmth of hands, the
-                  patience of teachers, and the courage of those who refuse to
-                  let our stories fade.
+                  From quiet studios to busy streets, from collectors’ walls to
+                  public rooms—each piece carries the warmth of hands, the
+                  patience of makers, and the courage of those who keep visual
+                  culture alive in Lagos.
                 </p>
               </div>
             </div>

@@ -1,4 +1,4 @@
-# Oríkì Art Gallery
+# TIMES Art Gallery
 
 ## Tech Stack
 

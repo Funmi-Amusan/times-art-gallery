@@ -3,9 +3,9 @@ import ClientLayout from "@/client-layout";
 import "./globals.css";
 
 export const metadata = {
-  title: "Oríkì Art Gallery | Lagos",
+  title: "TIMES Art Gallery | Lagos",
   description:
-    "A Yoruba art gallery in Lagos: curated exhibitions of painting, sculpture, textiles, and sacred craft—where our histories are seen, felt, and passed forward with care.",
+    "A contemporary art gallery in Lagos—paintings, textiles, sculpture, furniture, and more—where work from the city and beyond is curated, shown, and cared for with intention.",
 };
 
 export default function RootLayout({ children }) {

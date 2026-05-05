@@ -11,7 +11,7 @@ import "./Footer.css";
 gsap.registerPlugin(ScrollTrigger);
 
 const FOOTER_ARC_TEXT =
-  "Where Yoruba art is seen, named, and held with reverence  · ";
+  "Where art in Lagos is seen, named, and held with care  · ";
 const FOOTER_ARC_REPEAT = 14;
 const FOOTER_ARC_PATH =
   "M 0,280 C 300,280 450,40 700,40 C 950,40 1100,280 1400,280";
@@ -112,7 +112,7 @@ export default function Footer() {
         <div className="footer-content">
           <div className="footer-center">
             <div className="footer-brand">
-              <h1 className="subheader">Oríkì</h1>
+              <h1 className="subheader">TIMES</h1>
               <h1>Art Gallery</h1>
             </div>
 
@@ -155,13 +155,13 @@ export default function Footer() {
               ))}
             </div>
             <p className="sm" id="footer-contact-email">
-              hello@orikiartgallery.com
+              hello@timesartgallery.com
             </p>
           </div>
         </div>
 
         <div className="footer-bottom">
-          <p className="sm">&copy; Oríkì Art Gallery</p>
+          <p className="sm">&copy; TIMES Art Gallery</p>
           <p className="sm">Built by Codegrid</p>
         </div>
       </div>

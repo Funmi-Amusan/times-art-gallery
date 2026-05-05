@@ -17,7 +17,7 @@ const REPORT_VARIANTS = {
     slug: "abstract",
     hero: {
       image: "/images/abstract/img1.png",
-      imageAlt: "Abstract study — Oríkì",
+      imageAlt: "Abstract study — TIMES",
       subheader: "Collection",
       title: "Abstract",
       metaLeft: ["Lagos,", "Studio wing"],
@@ -27,7 +27,7 @@ const REPORT_VARIANTS = {
       title: "Gesture & ground",
       paragraphs: [
         "These works refuse literal description. They ask the eye to travel across rhythm, weight, and silence—the same way memory refuses a single caption. Color fields and marks accumulate like layers of conversation: what was said, what was held back, what returns in dreams.",
-        "At Oríkì we present abstraction not as escape from story, but as another dialect of it. Each piece carries the heat of decision: when to stop, when to scar the surface, when to let the underpainting speak. The collection invites slow looking, the way one listens to an elder who measures each word.",
+        "At TIMES we present abstraction not as escape from story, but as another dialect of it. Each piece carries the heat of decision: when to stop, when to scar the surface, when to let the underpainting speak. The collection invites slow looking, the way one listens to an elder who measures each word.",
       ],
     },
     current: {
@@ -62,7 +62,7 @@ const REPORT_VARIANTS = {
         { label: "Framing", value: "Oak floater frame", position: "bottom-right" },
       ],
       [
-        { label: "Curator", value: "Oríkì acquisitions", position: "top-right" },
+        { label: "Curator", value: "TIMES acquisitions", position: "top-right" },
       ],
     ],
   },
@@ -71,7 +71,7 @@ const REPORT_VARIANTS = {
     slug: "acrylic",
     hero: {
       image: "/images/acrylic/img1.png",
-      imageAlt: "Acrylic painting — Oríkì",
+      imageAlt: "Acrylic painting — TIMES",
       subheader: "Collection",
       title: "Acrylic",
       metaLeft: ["Victoria Island,", "Gallery II"],
@@ -119,7 +119,7 @@ const REPORT_VARIANTS = {
     slug: "fabric",
     hero: {
       image: "/images/fabrics/img1.png",
-      imageAlt: "Textile work — Oríkì",
+      imageAlt: "Textile work — TIMES",
       subheader: "Collection",
       title: "Fabric",
       metaLeft: ["Osogbo,", "Textile archive"],
@@ -128,7 +128,7 @@ const REPORT_VARIANTS = {
     discovery: {
       title: "Thread as witness",
       paragraphs: [
-        "Cloth holds time differently from stone or pigment: it folds, frays, and carries the chemistry of indigo, camwood, and ash like a diary written in smell and touch. The pieces gathered here honor the long Yoruba conversation between pattern, proverbs, and the body that wears the work.",
+        "Cloth holds time differently from stone or pigment: it folds, frays, and carries dye and touch like a diary written in smell and texture. The pieces gathered here trace how pattern, narrative, and the body that wears the work stay in dialogue across traditions and studios.",
         "We document them with the same care given to sculpture—measuring tension in weave, noting where repair becomes ornament, where the repeat breaks deliberately to mark a human decision.",
       ],
     },
@@ -136,7 +136,7 @@ const REPORT_VARIANTS = {
       title: "What the hands already knew",
       paragraphs: [
         "Irregularities are not flaws; they are signatures of breath and fatigue, of a loom obeyed and gently argued with. When you stand close, you meet a rhythm older than the room.",
-        "Scroll through the sequence below as you would unfold a length of aso-oke: slowly, with respect for the weight of each section.",
+        "Scroll through the sequence below as you would unfold a length of cloth: slowly, with respect for the weight of each section.",
       ],
       ctaHref: "/chronicles",
       ctaLabel: "Walk the collection",
@@ -167,7 +167,7 @@ const REPORT_VARIANTS = {
     slug: "furniture",
     hero: {
       image: "/images/furniture/img1.png",
-      imageAlt: "Furniture study — Oríkì",
+      imageAlt: "Furniture study — TIMES",
       subheader: "Collection",
       title: "Furniture",
       metaLeft: ["Lagos,", "Design wing"],
@@ -176,8 +176,8 @@ const REPORT_VARIANTS = {
     discovery: {
       title: "Lineage & care",
       paragraphs: [
-        "These pieces treat wood and joinery as a language: quiet joints, honest grain, profiles that reference Yoruba interior life without pastiche. Furniture here is understood as something you live beside—weight, warmth, and the small sounds a chair makes when someone settles in to listen.",
-        "Oríkì commissions and acquires works that age with dignity: oils from hands, sun at a window, the patina that proves a room was used with love.",
+        "These pieces treat wood and joinery as a language: quiet joints, honest grain, profiles shaped for real Lagos rooms without pastiche. Furniture here is understood as something you live beside—weight, warmth, and the small sounds a chair makes when someone settles in to listen.",
+        "TIMES commissions and acquires works that age with dignity: oils from hands, sun at a window, the patina that proves a room was used with love.",
       ],
     },
     current: {

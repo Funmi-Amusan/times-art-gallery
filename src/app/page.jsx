@@ -25,7 +25,7 @@ export default function Home() {
         <div className="container">
           <div className="hero-header">
             <Copy animateOnScroll={false} delay={heroDelay}>
-              <h1 className="subheader">Oríkì</h1>
+              <h1 className="subheader">TIMES</h1>
               <h1 className="hero-title-main">
                 <span>Art</span>
                 <span>Gallery</span>
