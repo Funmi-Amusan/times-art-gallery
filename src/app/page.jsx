@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Preloader, { isInitialLoad } from "@/components/Preloader/Preloader";
 import Showreel from "@/components/Showreel/Showreel";
 import About from "@/components/About/About";
@@ -19,7 +20,14 @@ export default function Home() {
 
       <section className="hero">
         <div className="hero-img">
-          <img src="/images/hero.png" alt="" />
+          <Image
+            src="/images/hero.png"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="hero-img-media"
+          />
         </div>
 
         <div className="container">

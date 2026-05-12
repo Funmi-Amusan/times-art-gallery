@@ -34,11 +34,14 @@
 }
 
 .chronicles-slide-img {
+  position: relative;
   width: 100%;
   height: 100%;
-  background-size: cover;
-  background-position: 50% 50%;
-  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.chronicles-slide-img-media {
+  object-fit: cover;
 }
 
 .chronicles-slide-content {

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -143,7 +144,13 @@ export default function FeaturedCards() {
             {FEATURED_CARDS_DATA.map((card) => (
               <div className="featured-card" key={card.title}>
                 <div className="featured-card-img">
-                  <img src={card.image} alt="" />
+                  <Image
+                    src={card.image}
+                    alt=""
+                    fill
+                    sizes="(max-width: 1000px) 100vw, 40vw"
+                    className="featured-card-img-media"
+                  />
                 </div>
                 <div className="featured-card-content">
                   <h6 className="subheader">{card.subtitle}</h6>

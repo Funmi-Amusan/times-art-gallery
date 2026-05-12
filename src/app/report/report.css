@@ -162,9 +162,12 @@ div.pin-spacer:has(> .report-section) {
   inset: 0;
   width: 100%;
   height: 100%;
-  background-size: cover;
-  background-position: 50% 50%;
-  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.report-hero-image-media,
+.report-img-media {
+  object-fit: cover;
 }
 
 .report-img::after {

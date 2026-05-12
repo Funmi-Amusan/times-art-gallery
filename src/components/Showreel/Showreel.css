@@ -67,8 +67,8 @@
   border-radius: 0.75rem;
 }
 
-.showreel-visual img {
-  position: absolute;
+.showreel-visual-media {
+  object-fit: cover;
 }
 
 .showreel-visual--compact {

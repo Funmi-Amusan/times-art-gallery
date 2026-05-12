@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -252,7 +253,13 @@ export default function TransmitPage() {
             {transmitCards.map((card) => (
               <div className="transmit-card" id={card.id} key={card.id}>
                 <div className="transmit-card-front">
-                  <img src={card.image} alt={card.label} />
+                  <Image
+                    src={card.image}
+                    alt={card.label}
+                    fill
+                    sizes="(max-width: 999px) 100vw, 25vw"
+                    className="transmit-card-front-media"
+                  />
                 </div>
                 <div className="transmit-card-back">
                   <span className="transmit-card-index">[ {card.index} ]</span>

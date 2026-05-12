@@ -14,6 +14,10 @@
   height: 100%;
 }
 
+.hero-img-media {
+  object-fit: cover;
+}
+
 .hero-img::after {
   content: "";
   position: absolute;

@@ -106,6 +106,10 @@ div.pin-spacer:has(> .transmit-sticky) {
   backface-visibility: hidden;
 }
 
+.transmit-card-front-media {
+  object-fit: cover;
+}
+
 .transmit-card-back {
   display: flex;
   justify-content: center;

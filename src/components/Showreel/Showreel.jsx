@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -167,7 +168,13 @@ export default function Showreel() {
 
       <div className="container">
         <div className="showreel-visual">
-          <img src="/images/museum.png" alt="" />
+          <Image
+            src="/images/museum.png"
+            alt=""
+            fill
+            sizes="(max-width: 999px) 75vw, 25vw"
+            className="showreel-visual-media"
+          />
 
           <div className="showreel-marquee-container">
             <div className="showreel-marquee">

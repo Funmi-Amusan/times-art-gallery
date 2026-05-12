@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -99,7 +100,13 @@ export default function About() {
 
               <div className="about-services-left-copy">
                 <div className="about-services-image">
-                  <img src="/images/museum.png" alt="" />
+                  <Image
+                    src="/images/museum.png"
+                    alt=""
+                    fill
+                    sizes="140px"
+                    className="about-services-image-media"
+                  />
                 </div>
 
                 <p className="about-services-copy">
@@ -122,7 +129,13 @@ export default function About() {
 
                     <p className="mono sm">0{id + 1} {service.title}</p>
                     <div className="about-service-image">
-                      <img src={service.image} alt={service.alt} />
+                      <Image
+                        src={service.image}
+                        alt={service.alt}
+                        fill
+                        sizes="(max-width: 1000px) 90vw, 28vw"
+                        className="about-service-image-media"
+                      />
                     </div>
                   </div>
                 ))}

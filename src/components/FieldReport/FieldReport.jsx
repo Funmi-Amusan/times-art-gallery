@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -235,7 +236,14 @@ export default function FieldReport({ variant }) {
         <div className="container">
           <div className="report-hero-grid">
             <div className="report-hero-image">
-              <img src={hero.image} alt={hero.imageAlt} />
+              <Image
+                src={hero.image}
+                alt={hero.imageAlt}
+                fill
+                priority
+                sizes="(max-width: 1000px) 100vw, 50vw"
+                className="report-hero-image-media"
+              />
             </div>
             <div className="report-hero-right">
               <div className="report-header">
@@ -291,12 +299,18 @@ export default function FieldReport({ variant }) {
                 className="report-img"
                 key={`${variant}-${img.src}-${i}`}
                 style={{
-                  backgroundImage: `url(${img.src})`,
                   zIndex: i,
                   maskImage: `conic-gradient(from ${REPORT_WIPE_START_ANGLE}deg, #000 0deg, transparent 0deg)`,
                   WebkitMaskImage: `conic-gradient(from ${REPORT_WIPE_START_ANGLE}deg, #000 0deg, transparent 0deg)`,
                 }}
               >
+                <Image
+                  src={img.src}
+                  alt=""
+                  fill
+                  sizes="100vmin"
+                  className="report-img-media"
+                />
                 {dataBlocks[i]?.map((block, j) => (
                   <div
                     className={`report-data-block report-data-${block.position}`}

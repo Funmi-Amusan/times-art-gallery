@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import gsap from "gsap";
 import { Observer } from "gsap/Observer";
@@ -383,10 +384,16 @@ export default function ChroniclesPage() {
       <div className="chronicles-slides" ref={chroniclesSlidesRef}>
         {chronicles.map((item, i) => (
           <div className="chronicles-slide" key={i}>
-            <div
-              className="chronicles-slide-img"
-              style={{ backgroundImage: `url(${item.image})` }}
-            />
+            <div className="chronicles-slide-img">
+              <Image
+                src={item.image}
+                alt=""
+                fill
+                sizes="100vw"
+                className="chronicles-slide-img-media"
+                priority={i === 0}
+              />
+            </div>
             <div className="chronicles-slide-content">
               <p className="mono chronicles-slide-year">{item.year}</p>
               <div className="chronicles-slide-title-block">

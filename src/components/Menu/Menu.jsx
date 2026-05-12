@@ -2,6 +2,7 @@
 
 import { useRef, useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
+import Image from "next/image";
 import Link from "next/link";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
@@ -157,7 +158,13 @@ export default function Menu() {
             className="menu-box menu-logo"
             onClick={() => handleLinkClick("/")}
           >
-            <img src="/logo.svg" alt="Home" />
+            <Image
+              src="/logo.svg"
+              alt="Home"
+              width={24}
+              height={24}
+              unoptimized
+            />
           </Link>
 
           <button
