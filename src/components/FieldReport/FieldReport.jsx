@@ -241,7 +241,7 @@ export default function FieldReport({ variant }) {
                 alt={hero.imageAlt}
                 fill
                 priority
-                sizes="(max-width: 1000px) 100vw, 50vw"
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 600px"
                 className="report-hero-image-media"
               />
             </div>
@@ -308,7 +308,7 @@ export default function FieldReport({ variant }) {
                   src={img.src}
                   alt=""
                   fill
-                  sizes="100vmin"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 100vmin"
                   className="report-img-media"
                 />
                 {dataBlocks[i]?.map((block, j) => (

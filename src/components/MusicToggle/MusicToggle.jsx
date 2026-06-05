@@ -19,6 +19,9 @@ export default function MusicToggle() {
   const rafRef = useRef(null);
   const timeRef = useRef(0);
   const [isPlaying, setIsPlaying] = useState(false);
+  const isVisibleRef = useRef(true);
+  const ctxRef = useRef(null);
+  const sizeRef = useRef(40);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -26,6 +29,7 @@ export default function MusicToggle() {
 
     const ctx = canvas.getContext("2d");
     const size = 40;
+    sizeRef.current = size;
 
     canvas.width = size * 2;
     canvas.height = size * 2;
@@ -36,10 +40,14 @@ export default function MusicToggle() {
     ctx.lineCap = "round";
     ctx.lineJoin = "round";
 
+    ctxRef.current = ctx;
+
     const wave = waveRef.current;
     const midY = size / 2;
 
     function render() {
+      if (!isVisibleRef.current) return;
+
       rafRef.current = requestAnimationFrame(render);
 
       ctx.clearRect(0, 0, size, size);
@@ -70,10 +78,27 @@ export default function MusicToggle() {
       ctx.stroke();
     }
 
+    // IntersectionObserver to pause rendering when not visible
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          isVisibleRef.current = entry.isIntersecting;
+          if (entry.isIntersecting && !rafRef.current) {
+            render();
+          }
+        });
+      },
+      { threshold: 0 }
+    );
+
+    observer.observe(canvas);
+
+    // Initial render
     render();
 
     return () => {
       if (rafRef.current) cancelAnimationFrame(rafRef.current);
+      observer.disconnect();
     };
   }, []);
 

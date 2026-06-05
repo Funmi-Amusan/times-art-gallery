@@ -27,6 +27,7 @@ export default function Home() {
             priority
             sizes="100vw"
             className="hero-img-media"
+            quality={85}
           />
         </div>
 

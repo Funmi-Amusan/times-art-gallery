@@ -257,7 +257,7 @@ export default function TransmitPage() {
                     src={card.image}
                     alt={card.label}
                     fill
-                    sizes="(max-width: 999px) 100vw, 25vw"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
                     className="transmit-card-front-media"
                   />
                 </div>

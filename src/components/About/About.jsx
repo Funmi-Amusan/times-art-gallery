@@ -106,6 +106,7 @@ export default function About() {
                     fill
                     sizes="140px"
                     className="about-services-image-media"
+                    quality={80}
                   />
                 </div>
 
@@ -133,7 +134,7 @@ export default function About() {
                         src={service.image}
                         alt={service.alt}
                         fill
-                        sizes="(max-width: 1000px) 90vw, 28vw"
+                        sizes="(max-width: 768px) 90vw, (max-width: 1200px) 45vw, 28vw"
                         className="about-service-image-media"
                       />
                     </div>

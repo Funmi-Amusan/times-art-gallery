@@ -51,7 +51,7 @@ function preloadImages(sources) {
     sources.map(
       (src) =>
         new Promise((resolve) => {
-          const img = new Image();
+          const img = new window.Image();
           img.onload = resolve;
           img.onerror = resolve;
           img.src = src;

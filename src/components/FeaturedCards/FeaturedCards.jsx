@@ -148,7 +148,7 @@ export default function FeaturedCards() {
                     src={card.image}
                     alt=""
                     fill
-                    sizes="(max-width: 1000px) 100vw, 40vw"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 40vw"
                     className="featured-card-img-media"
                   />
                 </div>

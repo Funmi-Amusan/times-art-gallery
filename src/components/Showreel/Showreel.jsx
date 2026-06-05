@@ -172,7 +172,7 @@ export default function Showreel() {
             src="/images/museum.png"
             alt=""
             fill
-            sizes="(max-width: 999px) 75vw, 25vw"
+            sizes="(max-width: 768px) 75vw, 25vw"
             className="showreel-visual-media"
           />
 
