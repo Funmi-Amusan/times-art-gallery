@@ -20,6 +20,26 @@ const nextConfig = {
         destination: "/collections",
         permanent: true,
       },
+      {
+        source: "/furniture",
+        destination: "/collections/furniture",
+        permanent: true,
+      },
+      {
+        source: "/fabric",
+        destination: "/collections/fabric",
+        permanent: true,
+      },
+      {
+        source: "/acrylic",
+        destination: "/collections/acrylic",
+        permanent: true,
+      },
+      {
+        source: "/nature",
+        destination: "/collections/nature",
+        permanent: true,
+      },
     ];
   },
   turbopack: {

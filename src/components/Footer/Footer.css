@@ -143,8 +143,10 @@
   padding-bottom: 1.5rem;
 }
 
-.footer-contact > p {
+.footer-contact > p,
+.footer-contact > a {
   color: var(--base-400);
+  text-decoration: none;
 }
 
 .footer-socials {

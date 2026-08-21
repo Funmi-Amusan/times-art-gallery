@@ -393,7 +393,7 @@ export default function ChroniclesPage() {
               <p className="mono chronicles-slide-year">{item.year}</p>
               <div className="chronicles-slide-title-block">
                 <ChroniclesTitleLink
-                  href={`/${item.subtitle}`}
+                  href={`/collections/${item.subtitle}`}
                   title={item.title}
                   collection={item.subtitle}
                 />

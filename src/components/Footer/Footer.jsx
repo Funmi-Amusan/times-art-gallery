@@ -154,9 +154,9 @@ export default function Footer() {
                 </Link>
               ))}
             </div>
-            <p className="sm" id="footer-contact-email">
+            <a href="mailto:hello@timesartgallery.com" className="sm" id="footer-contact-email">
               hello@timesartgallery.com
-            </p>
+            </a>
           </div>
         </div>
 

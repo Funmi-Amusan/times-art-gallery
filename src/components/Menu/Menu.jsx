@@ -15,7 +15,6 @@ gsap.registerPlugin(useGSAP);
 const MENU_PRIMARY_LINKS = [
   { href: "/", label: "Home" },
   { href: "/collections", label: "The collection" },
-  { href: "/report", label: "In focus" },
   { href: "/catalog", label: "Viewing room" },
   { href: "/contact", label: "Contact" },
 ];
