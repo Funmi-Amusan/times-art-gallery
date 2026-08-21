@@ -9,7 +9,7 @@ import MusicToggle from "./components/MusicToggle/MusicToggle";
 import TransitionProvider from "./providers/TransitionProvider";
 
 const MOBILE_BREAKPOINT = 1000;
-const FOOTER_EXCLUDED_ROUTES = ["/catalog", "/chronicles"];
+const FOOTER_EXCLUDED_ROUTES = ["/catalog", "/collections"];
 
 const LENIS_EASING = (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t));
 
@@ -47,6 +47,7 @@ export default function ClientLayout({ children }) {
   const pathname = usePathname();
 
   const [isMobile, setIsMobile] = useState(false);
+  const [areControlsHidden, setAreControlsHidden] = useState(false);
 
   useEffect(() => {
     const handleResize = () =>
@@ -56,6 +57,26 @@ export default function ClientLayout({ children }) {
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
+  useEffect(() => {
+    let lastScrollY = window.scrollY;
+
+    const handleScroll = () => {
+      const currentScrollY = window.scrollY;
+      const scrollDelta = currentScrollY - lastScrollY;
+
+      if (currentScrollY <= 16) {
+        setAreControlsHidden(false);
+        lastScrollY = currentScrollY;
+      } else if (Math.abs(scrollDelta) >= 8) {
+        setAreControlsHidden(scrollDelta > 0);
+        lastScrollY = currentScrollY;
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
   const lenisOptions = isMobile ? LENIS_MOBILE : LENIS_DESKTOP;
   const showFooter = !FOOTER_EXCLUDED_ROUTES.includes(pathname);
 
@@ -63,8 +84,8 @@ export default function ClientLayout({ children }) {
     <TransitionProvider>
       <ReactLenis root options={lenisOptions}>
         <div className="page" ref={pageRef}>
-          <Menu />
-          <MusicToggle />
+          <Menu isHidden={areControlsHidden} />
+          <MusicToggle isHidden={areControlsHidden} />
           <div className="page-wrapper" ref={pageWrapperRef}>
             {children}
             {showFooter && <Footer />}

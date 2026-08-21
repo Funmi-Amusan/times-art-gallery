@@ -142,7 +142,7 @@ export default function CTA() {
             />
           </div>
 
-          <Button href="/transmit" theme="dark">
+          <Button href="/contact" theme="dark">
             Reserve your visit
           </Button>
         </div>

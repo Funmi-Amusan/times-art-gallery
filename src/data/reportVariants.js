@@ -36,7 +36,7 @@ const REPORT_VARIANTS = {
         "The studio process here is visible in ridges, scrapes, and translucent veils—evidence that the hand moved with conviction. There is courage in leaving a passage unfinished, or in placing a sharp chord of pigment beside a whisper of grey.",
         "Visitors often describe these canvases as sound made still: a hum you feel in the chest before language arrives. We keep them in this report so you can approach them twice—once with appetite, once with reverence.",
       ],
-      ctaHref: "/chronicles",
+      ctaHref: "/collections",
       ctaLabel: "Walk the collection",
     },
     layers: [
@@ -88,7 +88,7 @@ const REPORT_VARIANTS = {
         "Look for the underdrawing ghosting through—a map the artist refused to erase—and for brush hairs caught in varnish, proof of proximity. These are not prints; they are decisions frozen at the last responsible moment.",
         "The report sequence below moves you through five focal works. Let each layer replace the last the way one song hands off to another on a long drive: same road, new weather.",
       ],
-      ctaHref: "/chronicles",
+      ctaHref: "/collections",
       ctaLabel: "Walk the collection",
     },
     layers: [
@@ -136,7 +136,7 @@ const REPORT_VARIANTS = {
         "Irregularities are not flaws; they are signatures of breath and fatigue, of a loom obeyed and gently argued with. When you stand close, you meet a rhythm older than the room.",
         "Scroll through the sequence below as you would unfold a length of cloth: slowly, with respect for the weight of each section.",
       ],
-      ctaHref: "/chronicles",
+      ctaHref: "/collections",
       ctaLabel: "Walk the collection",
     },
     layers: [
@@ -184,7 +184,7 @@ const REPORT_VARIANTS = {
         "Each object answers a question of posture and hospitality: how high a armrest, how deep a seat, how much air should circulate beneath a tabletop. The maker’s knowledge is practical philosophy.",
         "Move through the report layers below to see surfaces, corners, and details the way a conservator would—slowly, with attention to how material meets light.",
       ],
-      ctaHref: "/chronicles",
+      ctaHref: "/collections",
       ctaLabel: "Walk the collection",
     },
     layers: [

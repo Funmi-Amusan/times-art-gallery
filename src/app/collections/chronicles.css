@@ -54,10 +54,10 @@
   padding: 1.5rem;
   background: linear-gradient(
     to top,
-    rgba(15, 15, 15, 0.8) 0%,
-    rgba(15, 15, 15, 0.25) 30%,
-    rgba(15, 15, 15, 0.25) 70%,
-    rgba(15, 15, 15, 0.5) 100%
+    rgba(15, 15, 15, 0.85) 0%,
+    rgba(15, 15, 15, 0.42) 30%,
+    rgba(15, 15, 15, 0.42) 70%,
+    rgba(15, 15, 15, 0.58) 100%
   );
   pointer-events: none;
 }
@@ -86,6 +86,7 @@
 }
 
 .chronicles-slide-title-block {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -93,6 +94,26 @@
   color: var(--base-300);
   perspective: 700px;
   transform-style: preserve-3d;
+  text-shadow: 0 0.1rem 0.55rem rgba(15, 15, 15, 0.58);
+}
+
+.chronicles-slide-title-block::before {
+  content: "";
+  position: absolute;
+  inset: -2rem -3rem;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(15, 15, 15, 0.58) 0%,
+    rgba(15, 15, 15, 0) 72%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.chronicles-slide-title-block > * {
+  position: relative;
+  z-index: 1;
 }
 
 .chronicles-word {
@@ -162,23 +183,29 @@
   z-index: 2;
 }
 
-.chronicles-title-underline {
-  position: absolute;
-  bottom: 5%;
-  left: 0;
-  right: 0;
-  height: 0.165rem;
-  background: var(--base-300);
-  transform: scaleX(0);
-  transform-origin: right center;
-  transition: transform 0.4s cubic-bezier(0.33, 1, 0.68, 1);
-  pointer-events: none;
-  z-index: 2;
+.chronicles-explore-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--base-300);
+  border-radius: 9px;
+  background-color: rgba(15, 15, 15, 0.7);
+  color: var(--base-300);
+  font-family: "DMMono", monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-.chronicles-title-link-hovered .chronicles-title-underline {
-  transform: scaleX(1);
-  transform-origin: left center;
+.chronicles-title-link:hover .chronicles-explore-cta,
+.chronicles-title-link:focus-visible .chronicles-explore-cta {
+  background-color: var(--base-300);
+  color: var(--base-500);
+  text-shadow: none;
 }
 
 @media screen and (max-width: 1000px) {
@@ -214,7 +241,8 @@
     order: 3;
   }
 
-  .chronicles-title-underline {
-    display: none !important;
+  .chronicles-explore-cta {
+    margin-top: 0.5rem;
+    font-size: 0.65rem;
   }
 }

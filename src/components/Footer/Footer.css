@@ -180,11 +180,28 @@
   }
 
   .footer-arc-text {
-    font-size: 2rem;
+    font-size: clamp(1rem, 2.75vw, 1.25rem);
   }
 
   .footer-content {
-    gap: 3rem;
+    gap: 2rem;
+  }
+
+  .footer-center {
+    gap: 1.5rem;
+  }
+
+  .footer-brand h1:not(.subheader) {
+    font-size: clamp(3rem, 8vw, 4rem);
+  }
+
+  .footer-brand .subheader {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    transform: translateX(-0.5em);
+  }
+
+  .footer-newsletter {
+    width: min(100%, 42rem);
   }
 
   .footer-nav-row {
@@ -199,7 +216,21 @@
   }
 
   .footer-newsletter-input {
-    min-width: 180px;
+    flex: 1;
+    min-width: 0;
+    font-size: 1rem;
+  }
+
+  .footer-newsletter-btn {
+    padding: 1rem 1.25rem;
+  }
+
+  .footer-bottom {
+    gap: 1rem;
+  }
+
+  .footer-bottom p.sm {
+    font-size: 0.95rem;
   }
 
   #footer-contact-email {

@@ -8,6 +8,20 @@ const nextConfig = {
     qualities: [75, 80, 85],
   },
   compress: true,
+  async redirects() {
+    return [
+      {
+        source: "/transmit",
+        destination: "/contact",
+        permanent: true,
+      },
+      {
+        source: "/chronicles",
+        destination: "/collections",
+        permanent: true,
+      },
+    ];
+  },
   turbopack: {
     root: ".",
   },

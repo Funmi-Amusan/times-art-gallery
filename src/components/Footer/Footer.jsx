@@ -17,13 +17,13 @@ const FOOTER_ARC_PATH =
   "M 0,280 C 300,280 450,40 700,40 C 950,40 1100,280 1400,280";
 
 const FOOTER_NAV_LEFT = [
-  { label: "The collection", href: "/chronicles" },
+  { label: "The collection", href: "/collections" },
   { label: "In focus", href: "/report" },
 ];
 
 const FOOTER_NAV_RIGHT = [
   { label: "Viewing room", href: "/catalog" },
-  { label: "Visit & connect", href: "/transmit" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const FOOTER_SOCIALS = ["Instagram", "Twitter", "YouTube"];

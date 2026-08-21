@@ -14,20 +14,18 @@ gsap.registerPlugin(useGSAP);
 
 const MENU_PRIMARY_LINKS = [
   { href: "/", label: "Home" },
-  { href: "/chronicles", label: "The collection" },
+  { href: "/collections", label: "The collection" },
   { href: "/report", label: "In focus" },
   { href: "/catalog", label: "Viewing room" },
-  { href: "/transmit", label: "Visit & connect" },
+  { href: "/contact", label: "Contact" },
 ];
 
 const MENU_FOOTER_LINKS_LEFT = [
   { href: "https://www.instagram.com/timesartgallery", label: "Instagram" },
-  { href: "https://x.com/timesartgallery", label: "X / Twitter" },
-  { href: "https://discord.com/invite/timesartgallery", label: "Discord" },
+  { href: "https://x.com/timesartgallery", label: "X" },
 ];
 
 const MENU_FOOTER_LINKS_RIGHT = [
-  { href: "https://vimeo.com/timesartgallery", label: "Vimeo" },
   { href: "https://www.youtube.com/@timesartgallery", label: "YouTube" },
   { href: "mailto:contact@timesartgallery.com", label: "Email" },
 ];
@@ -42,7 +40,7 @@ function MenuLineLink({ href, label, className = "", onClick }) {
   );
 }
 
-export default function Menu() {
+export default function Menu({ isHidden = false }) {
   const [isOpen, setIsOpen] = useState(false);
   const menuRef = useRef(null);
   const menuOpenTlRef = useRef(null);
@@ -150,7 +148,7 @@ export default function Menu() {
   };
 
   return (
-    <div className="menu-container">
+    <div className={`menu-container${isHidden && !isOpen ? " menu-container--hidden" : ""}`}>
       <div className="menu" ref={menuRef}>
         <div className="menu-rail">
           <Link

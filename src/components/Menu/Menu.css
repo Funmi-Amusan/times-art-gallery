@@ -8,6 +8,13 @@
   transform: translateX(-50%);
   pointer-events: none;
   z-index: 100000;
+  transition: opacity 250ms ease, transform 250ms ease;
+  will-change: opacity, transform;
+}
+
+.menu-container--hidden {
+  opacity: 0;
+  transform: translateX(-50%) translateY(-1rem);
 }
 
 .menu {
@@ -96,7 +103,7 @@ p.mono.menu-close-word {
 .menu-panel-nav {
   display: flex;
   flex-direction: column;
-  gap: 0.45rem;
+  gap: 1rem;
 }
 
 .menu-link {
@@ -143,7 +150,7 @@ p.mono.menu-close-word {
 
 .menu-link-main .menu-line {
   font-family: "Palace";
-  font-size: clamp(2.5rem, 5vw, 5rem);
+  font-size: clamp(1.875rem, 3.75vw, 3.75rem);
   font-weight: 400;
   line-height: 1;
   letter-spacing: -3%;

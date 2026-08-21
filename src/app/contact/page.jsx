@@ -266,7 +266,12 @@ export default function TransmitPage() {
                   <div className="transmit-card-info">
                     <div className="transmit-card-block">
                       <p className="mono sm">{card.label}</p>
-                      <p className="lg">{card.value}</p>
+                      <a
+                        href={`mailto:${card.value}`}
+                        className="transmit-card-email lg"
+                      >
+                        {card.value}
+                      </a>
                     </div>
                     <div className="transmit-card-block">
                       <p className="mono sm">{card.label2}</p>

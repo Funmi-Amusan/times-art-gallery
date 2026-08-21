@@ -12,7 +12,7 @@ const WAVE_CONFIG = {
   speed: -0.05,
 };
 
-export default function MusicToggle() {
+export default function MusicToggle({ isHidden = false }) {
   const canvasRef = useRef(null);
   const audioRef = useRef(null);
   const waveRef = useRef({ ...WAVE_CONFIG });
@@ -134,7 +134,7 @@ export default function MusicToggle() {
   return (
     <>
       <audio ref={audioRef} src="/music/bg.mp3" loop />
-      <div className="music-toggle-container">
+      <div className={`music-toggle-container${isHidden ? " music-toggle-container--hidden" : ""}`}>
         <button
           type="button"
           className={`music-toggle${isPlaying ? " music-toggle--on" : ""}`}

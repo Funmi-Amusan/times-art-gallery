@@ -52,3 +52,29 @@
   backface-visibility: hidden;
   color: var(--base-100);
 }
+
+@media (max-width: 999px) {
+  .catalog-header {
+    width: calc(100% - 2rem);
+  }
+
+  .catalog-header h1:not(.subheader) {
+    font-size: clamp(3rem, 8vw, 4rem);
+  }
+
+  .catalog-header .subheader {
+    font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+  }
+
+  .catalog-nav {
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+
+  .catalog-nav p.mono.sm {
+    flex: 0 0 auto;
+    font-size: clamp(0.55rem, 1.75vw, 0.75rem);
+    white-space: nowrap;
+  }
+}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import gsap from "gsap";
@@ -60,18 +60,13 @@ function preloadImages(sources) {
   );
 }
 
-function ChroniclesTitleLink({ href, title }) {
-  const [hovered, setHovered] = useState(false);
-
+function ChroniclesTitleLink({ href, title, collection }) {
   return (
-    <Link
-      href={href}
-      className={`chronicles-title-link${hovered ? " chronicles-title-link-hovered" : ""}`}
-      onMouseEnter={() => setHovered(true)}
-      onMouseLeave={() => setHovered(false)}
-    >
+    <Link href={href} className="chronicles-title-link">
       <h1>{title}</h1>
-      <span className="chronicles-title-underline" />
+      <span className="chronicles-explore-cta">
+        Explore the collection <span aria-hidden="true">→</span>
+      </span>
     </Link>
   );
 }
@@ -397,8 +392,11 @@ export default function ChroniclesPage() {
             <div className="chronicles-slide-content">
               <p className="mono chronicles-slide-year">{item.year}</p>
               <div className="chronicles-slide-title-block">
-                <h1 className="subheader">{item.subtitle}</h1>
-                <ChroniclesTitleLink href={`/${item.subtitle}`} title={item.title} />
+                <ChroniclesTitleLink
+                  href={`/${item.subtitle}`}
+                  title={item.title}
+                  collection={item.subtitle}
+                />
               </div>
               <div className="chronicles-slide-footer">
                 <p className="mono sm">{item.location}</p>

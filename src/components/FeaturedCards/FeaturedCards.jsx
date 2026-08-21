@@ -133,7 +133,7 @@ export default function FeaturedCards() {
             </Copy>
 
             <Copy variant="slide" delay={0.5}>
-              <Button href="/chronicles">View Collection</Button>
+              <Button href="/collections">View Collection</Button>
             </Copy>
           </div>
 
