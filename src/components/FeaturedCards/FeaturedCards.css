@@ -122,6 +122,12 @@
   font-size: clamp(1.5rem, 5vw, 4rem);
 }
 
+@media (min-width: 1001px) {
+  .featured-cards {
+    margin-bottom: 400svh;
+  }
+}
+
 @media (max-width: 1000px) {
   .featured-cards {
     height: auto;

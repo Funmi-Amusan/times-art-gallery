@@ -162,7 +162,7 @@ export default function TransmitPage() {
               transmitGapCompleted.current = false;
             }
 
-            if (transmitProgress >= 0.7 && !transmitFlipCompleted.current) {
+            if (transmitProgress >= 0.525 && !transmitFlipCompleted.current) {
               gsap.to(transmitCardEls, {
                 rotationY: 180,
                 duration: 0.75,
@@ -177,7 +177,7 @@ export default function TransmitPage() {
               });
               transmitFlipCompleted.current = true;
             } else if (
-              transmitProgress < 0.7 &&
+              transmitProgress < 0.525 &&
               transmitFlipCompleted.current
             ) {
               gsap.to(transmitCardEls, {

@@ -68,7 +68,7 @@ export default function FeaturedCards() {
           start: "top top",
           end: `+=${window.innerHeight * totalCards}px`,
           pin: true,
-          pinSpacing: true,
+          pinSpacing: false,
           scrub: true,
           onUpdate: (self) => {
             const progress = self.progress * totalCards;

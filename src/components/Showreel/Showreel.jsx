@@ -111,7 +111,7 @@ export default function Showreel() {
           start: "top top",
           end: () => `+=${window.innerHeight * 2}`,
           pin: true,
-          pinSpacing: true,
+          pinSpacing: false,
           onUpdate: (self) => {
             showreelHeaderFlip.progress(self.progress);
             showreelVisualFlip.progress(self.progress);

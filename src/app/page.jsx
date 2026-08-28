@@ -11,8 +11,7 @@ import Copy from "@/components/Copy/Copy";
 import "./home.css";
 
 export default function Home() {
-  const heroDelay = isInitialLoad ? 7 : 0.5;
-  const footerDelay = isInitialLoad ? 7.5 : 0.75;
+  const footerDelay = isInitialLoad ? 4 : 0.75;
 
   return (
     <>
@@ -33,13 +32,11 @@ export default function Home() {
 
         <div className="container">
           <div className="hero-header">
-            <Copy animateOnScroll={false} delay={heroDelay}>
-              <h1 className="subheader">TIMES</h1>
-              <h1 className="hero-title-main">
-                <span>Art</span>
-                <span>Gallery</span>
-              </h1>
-            </Copy>
+            <h1 className="subheader">TIMES</h1>
+            <h1 className="hero-title-main">
+              <span>Art</span>
+              <span>Gallery</span>
+            </h1>
           </div>
 
           <div className="hero-footer">
