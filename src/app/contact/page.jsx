@@ -7,8 +7,6 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import Copy from "@/components/Copy/Copy";
 
-import "./transmit.css";
-
 gsap.registerPlugin(ScrollTrigger);
 
 const transmitCards = [
@@ -224,58 +222,58 @@ export default function TransmitPage() {
 
   return (
     <>
-      <section className="transmit-hero">
-        <div className="container">
-          <div className="transmit-hero-header">
+      <section className="transmit-hero relative h-svh w-full bg-base-300 text-base-500">
+        <div className="container relative mx-auto flex h-full w-full max-w-[2000px] items-end p-3">
+          <div className="transmit-hero-header absolute left-1/2 top-1/2 w-[90%] -translate-x-1/2 -translate-y-1/2 max-[1000px]:w-[calc(100%-2rem)]">
             <Copy animateOnScroll={false} delay={0.65}>
-              <h1 className="subheader">We are listening</h1>
-              <h1>Reach the gallery</h1>
+              <h1 className="subheader translate-x-[-6rem] font-bellefair text-[clamp(2rem,4vw,6rem)] leading-[0.75] italic normal-case max-[1000px]:translate-x-0 max-[1000px]:text-[clamp(1.5rem,3.5vw,2.5rem)]">We are listening</h1>
+              <h1 className="text-center font-palace text-[clamp(3rem,8vw,4rem)] leading-[0.9] tracking-[-0.03em] uppercase lg:text-[clamp(7.5rem,15vw,15rem)]">Reach the gallery</h1>
             </Copy>
           </div>
-          <div className="transmit-hero-footer">
+          <div className="transmit-hero-footer mx-auto flex w-full justify-between p-3 max-[1000px]:items-center max-[1000px]:gap-3 max-[1000px]:p-4">
             <Copy variant="flicker" delay={0.85} animateOnScroll={false}>
-              <p className="mono sm">Victoria Island, Lagos</p>
+              <p className="mono sm whitespace-nowrap font-dm-mono text-[clamp(0.55rem,1.75vw,0.75rem)] font-medium uppercase">Victoria Island, Lagos</p>
             </Copy>
             <Copy variant="flicker" delay={0.85} animateOnScroll={false}>
-              <p className="mono sm">[ Doors open with warmth ]</p>
+              <p className="mono sm whitespace-nowrap font-dm-mono text-[clamp(0.55rem,1.75vw,0.75rem)] font-medium uppercase">[ Doors open with warmth ]</p>
             </Copy>
           </div>
         </div>
       </section>
 
-      <section className="transmit-sticky" ref={transmitStickyRef}>
-        <div className="container">
-          <div className="transmit-sticky-header" ref={transmitHeaderRef}>
-            <h6 className="v2">Three threads to pull—each answered by hand</h6>
+      <section className="transmit-sticky relative h-svh w-full bg-base-400 p-3 max-[1000px]:h-auto max-[1000px]:overflow-visible max-[1000px]:p-0" ref={transmitStickyRef}>
+        <div className="container relative mx-auto flex h-full w-full max-w-[2000px] flex-col items-center justify-center rounded-xl bg-base-400 p-3 max-[1000px]:h-auto max-[1000px]:gap-8 max-[1000px]:rounded-none max-[1000px]:py-32">
+          <div className="transmit-sticky-header absolute left-1/2 top-[20%] -translate-x-1/2 -translate-y-1/2 whitespace-nowrap text-center text-base-100 [will-change:transform,opacity] max-[1000px]:relative max-[1000px]:left-auto max-[1000px]:top-auto max-[1000px]:w-[calc(100%-2rem)] max-[1000px]:translate-x-0 max-[1000px]:translate-y-0 max-[1000px]:whitespace-normal max-[1000px]:[will-change:auto]" ref={transmitHeaderRef}>
+            <h6 className="v2 font-bellefair text-[clamp(2.25rem,7vw,3.5rem)] leading-[0.95] tracking-[-0.06em] normal-case lg:text-[clamp(2.5rem,5vw,5rem)]">Three threads to pull—each answered by hand</h6>
           </div>
 
-          <div className="transmit-card-container" ref={transmitContainerRef}>
+          <div className="transmit-card-container relative flex w-4/5 translate-y-[30px] [perspective:1000px] [will-change:width] max-[1000px]:w-full max-[1000px]:translate-y-0 max-[1000px]:flex-col max-[1000px]:gap-4 max-[1000px]:[perspective:none] max-[1000px]:[will-change:auto]" ref={transmitContainerRef}>
             {transmitCards.map((card) => (
-              <div className="transmit-card" id={card.id} key={card.id}>
-                <div className="transmit-card-front">
+              <div className="transmit-card relative flex-1 aspect-[5/7] [transform-style:preserve-3d] [transform-origin:top] max-[1000px]:flex-none max-[1000px]:aspect-square max-[1000px]:rounded-xl max-[1000px]:[transform-style:flat] max-[1000px]:[transform-origin:center]" id={card.id} key={card.id}>
+                <div className="transmit-card-front absolute h-full w-full overflow-hidden rounded-[inherit] [backface-visibility:hidden] max-[1000px]:hidden">
                   <Image
                     src={card.image}
                     alt={card.label}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
-                    className="transmit-card-front-media"
+                    className="transmit-card-front-media object-cover"
                   />
                 </div>
-                <div className="transmit-card-back">
-                  <span className="transmit-card-index">[ {card.index} ]</span>
-                  <div className="transmit-card-info">
-                    <div className="transmit-card-block">
-                      <p className="mono sm">{card.label}</p>
+                <div className={`transmit-card-back absolute flex h-full w-full items-center justify-center overflow-hidden rounded-[inherit] p-8 text-center [backface-visibility:hidden] [transform:rotateY(180deg)] max-[1000px]:p-6 max-[1000px]:[transform:none] ${card.id === "transmit-card-1" ? "bg-base-500 text-base-100" : card.id === "transmit-card-2" ? "bg-base-300 text-base-500" : "bg-base-200 text-base-500"}`}>
+                  <span className="transmit-card-index absolute left-6 top-6 font-dm-mono text-[0.8rem] uppercase opacity-40">[ {card.index} ]</span>
+                  <div className="transmit-card-info flex flex-col gap-24 max-[1000px]:gap-8">
+                    <div className="transmit-card-block flex flex-col gap-1">
+                      <p className="mono sm font-dm-mono text-[0.8rem] font-medium uppercase opacity-35">{card.label}</p>
                       <a
                         href={`mailto:${card.value}`}
-                        className="transmit-card-email lg"
+                        className="transmit-card-email break-words text-inherit no-underline hover:underline hover:underline-offset-[0.2em] focus-visible:underline focus-visible:underline-offset-[0.2em] font-bellefair text-[1.5rem] tracking-[-0.02em]"
                       >
                         {card.value}
                       </a>
                     </div>
-                    <div className="transmit-card-block">
-                      <p className="mono sm">{card.label2}</p>
-                      <p className="lg">{card.value2}</p>
+                    <div className="transmit-card-block flex flex-col gap-1">
+                      <p className="mono sm font-dm-mono text-[0.8rem] font-medium uppercase opacity-35">{card.label2}</p>
+                      <p className="font-bellefair text-[1.5rem] tracking-[-0.02em]">{card.value2}</p>
                     </div>
                   </div>
                 </div>

@@ -6,8 +6,6 @@ import { SplitText } from "gsap/SplitText";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 
-import "./Copy.css";
-
 gsap.registerPlugin(SplitText, ScrollTrigger);
 
 export default function Copy({
@@ -40,7 +38,8 @@ export default function Copy({
           if (splitType === "lines") {
             const split = SplitText.create(element, {
               type: "lines",
-              linesClass: "copy-line",
+              linesClass:
+                "copy-line block relative [transform-style:preserve-3d] [will-change:transform,opacity] [backface-visibility:hidden]",
             });
 
             splits.push(split);
@@ -48,7 +47,8 @@ export default function Copy({
           } else if (splitType === "words") {
             const split = SplitText.create(element, {
               type: "words",
-              wordsClass: "copy-word",
+              wordsClass:
+                "copy-word relative inline-block whitespace-nowrap px-[0.15em] py-[0.1em] mx-[-0.15em] my-[-0.1em] [transform-style:preserve-3d] [will-change:transform,opacity]",
             });
 
             splits.push(split);
@@ -56,8 +56,10 @@ export default function Copy({
           } else {
             const split = SplitText.create(element, {
               type: "words,chars",
-              wordsClass: "copy-word",
-              charsClass: "copy-char",
+              wordsClass:
+                "copy-word relative inline-block whitespace-nowrap px-[0.15em] py-[0.1em] mx-[-0.15em] my-[-0.1em] [transform-style:preserve-3d] [will-change:transform,opacity]",
+              charsClass:
+                "copy-char relative inline-block [transform-style:preserve-3d] [backface-visibility:hidden] [will-change:transform,opacity] overflow-visible",
             });
 
             splits.push(split);
@@ -151,7 +153,8 @@ export default function Copy({
         elements.forEach((element) => {
           const split = SplitText.create(element, {
             type: "chars",
-            charsClass: "copy-char",
+            charsClass:
+              "copy-char relative inline-block [transform-style:preserve-3d] [backface-visibility:hidden] [will-change:transform,opacity] overflow-visible",
           });
 
           splits.push(split);

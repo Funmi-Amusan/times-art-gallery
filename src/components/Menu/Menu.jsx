@@ -8,8 +8,6 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { useLenis } from "lenis/react";
 
-import "./Menu.css";
-
 gsap.registerPlugin(useGSAP);
 
 const MENU_PRIMARY_LINKS = [
@@ -32,8 +30,12 @@ const MENU_FOOTER_LINKS_RIGHT = [
 function MenuLineLink({ href, label, className = "", onClick }) {
   return (
     <Link href={href} className={className} onClick={onClick}>
-      <span className="menu-line-mask">
-        <span className="menu-line">{label}</span>
+      <span className="menu-line-mask block overflow-hidden">
+        <span className={`menu-line block [will-change:transform] ${
+          className.includes("main")
+            ? "font-palace text-[clamp(1.875rem,3.75vw,3.75rem)] leading-none tracking-[-0.03em] uppercase"
+            : "font-bellefair text-[1.3rem] tracking-[-0.02em]"
+        }`}>{label}</span>
       </span>
     </Link>
   );
@@ -147,12 +149,12 @@ export default function Menu({ isHidden = false }) {
   };
 
   return (
-    <div className={`menu-container${isHidden && !isOpen ? " menu-container--hidden" : ""}`}>
-      <div className="menu" ref={menuRef}>
-        <div className="menu-rail">
+    <div className={`menu-container fixed left-1/2 top-0 z-[100000] h-svh w-full max-w-[2000px] -translate-x-1/2 pointer-events-none [will-change:opacity,transform] transition-[opacity,transform] duration-250 ease-in-out ${isHidden && !isOpen ? "translate-y-[-1rem] opacity-0" : ""}`}>
+      <div className="menu fixed left-6 top-6 z-20 pointer-events-none" ref={menuRef}>
+        <div className="menu-rail flex flex-col gap-1.5 pointer-events-auto">
           <Link
             href="/"
-            className="menu-box menu-logo"
+            className="menu-box menu-logo inline-flex h-[4.5rem] w-[4.5rem] items-center justify-center rounded-[0.35rem] bg-base-100"
             onClick={() => handleLinkClick("/")}
           >
             <Image
@@ -160,61 +162,62 @@ export default function Menu({ isHidden = false }) {
               alt="Home"
               width={24}
               height={24}
+              className="h-6 w-6"
               unoptimized
             />
           </Link>
 
           <button
             type="button"
-            className="menu-box menu-toggle"
+            className="menu-box menu-toggle inline-flex h-48 w-[4.5rem] items-end justify-center rounded-[0.35rem] bg-base-100 pb-4 cursor-pointer"
             onClick={handleToggle}
             aria-expanded={isOpen}
             aria-controls="main-menu-panel"
           >
-            <span className="menu-toggle-mask">
-              <p className="mono sm menu-toggle-word">Menu</p>
-              <p className="mono sm menu-close-word">Close</p>
+            <span className="menu-toggle-mask grid min-w-[5ch] place-items-center overflow-hidden leading-none">
+              <p className="mono sm menu-toggle-word col-start-1 row-start-1 leading-none tracking-normal text-base-400 font-dm-mono text-[0.8rem] font-medium uppercase">Menu</p>
+              <p className="mono sm menu-close-word col-start-1 row-start-1 leading-none tracking-normal text-base-400 font-dm-mono text-[0.8rem] font-medium uppercase">Close</p>
             </span>
           </button>
         </div>
 
-        <aside id="main-menu-panel" className="menu-panel">
-          <div className="menu-panel-top">
-            <p className="mono sm">TIMES Art Gallery</p>
+        <aside id="main-menu-panel" className="menu-panel invisible absolute left-[4.875rem] top-0 flex h-[min(100rem,calc(100svh-3rem))] max-h-[min(60rem,calc(100svh-3rem))] w-[min(35rem,calc(100vw-7.85rem))] flex-col rounded-[0.35rem] bg-base-100 p-6 text-base-400 pointer-events-none [will-change:clip-path]">
+          <div className="menu-panel-top mb-20">
+            <p className="mono sm font-dm-mono text-[0.8rem] font-medium uppercase">TIMES Art Gallery</p>
           </div>
 
-          <nav className="menu-panel-nav" aria-label="Main pages">
+          <nav className="menu-panel-nav flex flex-col gap-4" aria-label="Main pages">
             {MENU_PRIMARY_LINKS.map((link) => (
               <MenuLineLink
                 key={link.href}
                 href={link.href}
                 label={link.label}
-                className="menu-link menu-link-main"
+                className="menu-link menu-link-main relative inline-block w-fit overflow-hidden text-base-400 no-underline after:absolute after:bottom-[5%] after:right-0 after:h-[0.165rem] after:w-full after:origin-right after:scale-x-0 after:bg-base-500 after:transition-transform after:duration-400 after:ease-[cubic-bezier(0.4,0,0.2,1)] after:content-[''] hover:after:origin-left hover:after:scale-x-100 max-[1000px]:after:hidden"
                 onClick={() => handleLinkClick(link.href)}
               />
             ))}
           </nav>
 
-          <div className="menu-panel-footer">
-            <div className="menu-panel-footer-col">
+          <div className="menu-panel-footer mt-auto grid grid-cols-2 gap-8 pt-10">
+            <div className="menu-panel-footer-col flex flex-col gap-[0.4rem]">
               {MENU_FOOTER_LINKS_LEFT.map((link) => (
                 <MenuLineLink
                   key={link.label}
                   href={link.href}
                   label={link.label}
-                  className="menu-link menu-link-footer"
+                  className="menu-link menu-link-footer relative inline-block w-fit overflow-hidden text-base-400 no-underline after:absolute after:bottom-[5%] after:right-0 after:h-[0.095rem] after:w-full after:origin-right after:scale-x-0 after:bg-base-500 after:transition-transform after:duration-400 after:ease-[cubic-bezier(0.4,0,0.2,1)] after:content-[''] hover:after:origin-left hover:after:scale-x-100 max-[1000px]:after:hidden"
                   onClick={() => handleLinkClick(link.href)}
                 />
               ))}
             </div>
 
-            <div className="menu-panel-footer-col">
+            <div className="menu-panel-footer-col flex flex-col gap-[0.4rem]">
               {MENU_FOOTER_LINKS_RIGHT.map((link) => (
                 <MenuLineLink
                   key={link.label}
                   href={link.href}
                   label={link.label}
-                  className="menu-link menu-link-footer"
+                  className="menu-link menu-link-footer relative inline-block w-fit overflow-hidden text-base-400 no-underline after:absolute after:bottom-[5%] after:right-0 after:h-[0.095rem] after:w-full after:origin-right after:scale-x-0 after:bg-base-500 after:transition-transform after:duration-400 after:ease-[cubic-bezier(0.4,0,0.2,1)] after:content-[''] hover:after:origin-left hover:after:scale-x-100 max-[1000px]:after:hidden"
                   onClick={() => handleLinkClick(link.href)}
                 />
               ))}

@@ -7,8 +7,6 @@ import gsap from "gsap";
 import { Observer } from "gsap/Observer";
 import { SplitText } from "gsap/SplitText";
 
-import "./chronicles.css";
-
 gsap.registerPlugin(Observer, SplitText);
 
 const chronicles = [
@@ -62,9 +60,9 @@ function preloadImages(sources) {
 
 function ChroniclesTitleLink({ href, title, collection }) {
   return (
-    <Link href={href} className="chronicles-title-link">
-      <h1>{title}</h1>
-      <span className="chronicles-explore-cta">
+    <Link href={href} className="chronicles-title-link relative z-2 inline-block w-fit cursor-pointer text-inherit no-underline">
+      <h1 className="font-palace text-[clamp(4rem,8vw,8rem)] leading-none tracking-[-0.03em] uppercase">{title}</h1>
+      <span className="chronicles-explore-cta mt-4 inline-flex items-center gap-2 rounded-[9px] border border-base-300 bg-[rgba(15,15,15,0.7)] px-[0.9rem] py-[0.65rem] font-dm-mono text-[0.75rem] font-medium tracking-[0.04em] text-base-300 uppercase transition-colors duration-250 hover:bg-base-300 hover:text-base-500 hover:[text-shadow:none] focus-visible:bg-base-300 focus-visible:text-base-500">
         Explore the collection <span aria-hidden="true">→</span>
       </span>
     </Link>
@@ -100,7 +98,8 @@ export default function ChroniclesPage() {
       const chroniclesSplitInstances = [...chroniclesH1s].map((h1) =>
         SplitText.create(h1, {
           type: "words",
-          wordsClass: "chronicles-word",
+          wordsClass:
+            "chronicles-word relative inline-block whitespace-nowrap px-[0.15em] py-[0.1em] mx-[-0.15em] my-[-0.1em] [transform-style:preserve-3d] [will-change:transform,opacity] [backface-visibility:hidden]",
         }),
       );
       return chroniclesSplitInstances;
@@ -137,7 +136,7 @@ export default function ChroniclesPage() {
       const flickerSplits = flickerTargets.map((el) =>
         SplitText.create(el, {
           type: "chars",
-          charsClass: "chronicles-flicker-char",
+          charsClass: "chronicles-flicker-char inline-block [will-change:opacity]",
         }),
       );
 
@@ -375,47 +374,47 @@ export default function ChroniclesPage() {
   const chroniclesTotal = String(chronicles.length).padStart(2, "0");
 
   return (
-    <div className="chronicles-page" ref={chroniclesPageRef}>
-      <div className="chronicles-slides" ref={chroniclesSlidesRef}>
+    <div className="chronicles-page relative h-svh w-full overflow-hidden bg-base-500 text-base-300" ref={chroniclesPageRef}>
+      <div className="chronicles-slides grid h-svh w-full grid-cols-1 grid-rows-[100%] place-items-center overflow-hidden" ref={chroniclesSlidesRef}>
         {chronicles.map((item, i) => (
-          <div className="chronicles-slide" key={i}>
-            <div className="chronicles-slide-img">
+          <div className="chronicles-slide relative col-start-1 row-start-1 grid h-full w-full place-items-center overflow-hidden [will-change:transform]" key={i}>
+            <div className="chronicles-slide-img relative h-full w-full overflow-hidden">
               <Image
                 src={item.image}
                 alt=""
                 fill
                 sizes="100vw"
-                className="chronicles-slide-img-media"
+                className="chronicles-slide-img-media object-cover"
                 priority={i === 0}
               />
             </div>
-            <div className="chronicles-slide-content">
-              <p className="mono chronicles-slide-year">{item.year}</p>
-              <div className="chronicles-slide-title-block">
+            <div className="chronicles-slide-content pointer-events-none absolute inset-0 flex flex-col items-center justify-between bg-[linear-gradient(to_top,rgba(15,15,15,0.85)_0%,rgba(15,15,15,0.42)_30%,rgba(15,15,15,0.42)_70%,rgba(15,15,15,0.58)_100%)] p-6 max-[1000px]:justify-end max-[1000px]:gap-36 max-[1000px]:pb-[4.5rem]">
+              <p className="mono chronicles-slide-year font-dm-mono text-[0.85rem] font-medium text-base-300 uppercase">{item.year}</p>
+              <div className="chronicles-slide-title-block relative z-0 flex flex-col items-center text-center text-base-300 [perspective:700px] [transform-style:preserve-3d] [text-shadow:0_0.1rem_0.55rem_rgba(15,15,15,0.58)] before:absolute before:inset-[-2rem_-3rem] before:z-0 before:rounded-full before:bg-[radial-gradient(ellipse_at_center,rgba(15,15,15,0.58)_0%,rgba(15,15,15,0)_72%)] before:content-[''] before:pointer-events-none [&>*]:relative [&>*]:z-1">
                 <ChroniclesTitleLink
                   href={`/collections/${item.subtitle}`}
                   title={item.title}
                   collection={item.subtitle}
                 />
               </div>
-              <div className="chronicles-slide-footer">
-                <p className="mono sm">{item.location}</p>
-                <div className="chronicles-slide-tags">
+              <div className="chronicles-slide-footer relative flex w-full max-w-[2000px] items-center p-1.5 text-base-300 max-[1000px]:flex-col max-[1000px]:flex-wrap max-[1000px]:gap-3">
+                <p className="mono sm font-dm-mono text-[0.8rem] font-medium uppercase">{item.location}</p>
+                <div className="chronicles-slide-tags absolute left-1/2 flex -translate-x-1/2 gap-2 max-[1000px]:static max-[1000px]:order-3 max-[1000px]:w-full max-[1000px]:translate-x-0 max-[1000px]:justify-center">
                   {item.tags.map((tag, j) => (
-                    <span className="chronicles-slide-tag" key={j}>
-                      <p className="mono sm">{tag}</p>
+                    <span className="chronicles-slide-tag h-max rounded-[0.2rem] border border-base-300 px-[0.65rem] py-1 text-center" key={j}>
+                      <p className="mono sm font-dm-mono text-[0.8rem] font-medium uppercase">{tag}</p>
                     </span>
                   ))}
                 </div>
-                <p className="mono sm chronicles-slide-counter">
+                <p className="mono sm chronicles-slide-counter ml-auto font-dm-mono text-[0.8rem] font-medium uppercase max-[1000px]:w-full max-[1000px]:text-center">
                   TMS {String(i + 1).padStart(2, "0")} / {chroniclesTotal}
                 </p>
               </div>
             </div>
           </div>
         ))}
-        <div className="chronicles-deco"></div>
-        <div className="chronicles-deco"></div>
+        <div className="chronicles-deco relative col-start-1 row-start-1 h-full w-full bg-base-300 pointer-events-none [will-change:transform]"></div>
+        <div className="chronicles-deco relative col-start-1 row-start-1 h-full w-full bg-base-300 pointer-events-none [will-change:transform]"></div>
       </div>
     </div>
   );

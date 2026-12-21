@@ -3,8 +3,6 @@
 import { useRef, useEffect, useState } from "react";
 import gsap from "gsap";
 
-import "./MusicToggle.css";
-
 const WAVE_CONFIG = {
   points: 80,
   stretch: 10,
@@ -33,9 +31,6 @@ export default function MusicToggle({ isHidden = false }) {
 
     canvas.width = size * 2;
     canvas.height = size * 2;
-    canvas.style.width = `${size}px`;
-    canvas.style.height = `${size}px`;
-
     ctx.scale(2, 2);
     ctx.lineCap = "round";
     ctx.lineJoin = "round";
@@ -134,20 +129,20 @@ export default function MusicToggle({ isHidden = false }) {
   return (
     <>
       <audio ref={audioRef} src="/music/bg.mp3" loop />
-      <div className={`music-toggle-container${isHidden ? " music-toggle-container--hidden" : ""}`}>
+      <div className={`music-toggle-container fixed left-1/2 top-0 z-20 h-svh w-full max-w-[2000px] -translate-x-1/2 pointer-events-none [will-change:opacity,transform] transition-[opacity,transform] duration-250 ease-in-out ${isHidden ? "translate-y-[-1rem] opacity-0" : ""}`}>
         <button
           type="button"
-          className={`music-toggle${isPlaying ? " music-toggle--on" : ""}`}
+          className={`music-toggle group/music-toggle absolute right-6 top-6 z-20 inline-flex h-[4.5rem] w-[4.5rem] items-center justify-center overflow-hidden rounded-[0.4rem] bg-transparent p-0 text-base-500 pointer-events-auto outline-none transition-colors duration-300 ${isPlaying ? "text-base-500" : ""}`}
           onClick={handleToggle}
           aria-pressed={isPlaying}
           aria-label={isPlaying ? "Mute music" : "Play music"}
         >
-          <span className="music-toggle__bg" aria-hidden="true">
-            <span className="music-toggle__base" />
-            <span className="music-toggle__fill" />
+          <span className="music-toggle__bg absolute inset-0 block pointer-events-none" aria-hidden="true">
+            <span className={`music-toggle__base absolute inset-0 z-0 rounded-[0.4rem] bg-base-100 transition-transform duration-[350ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${isPlaying ? "scale-90" : "scale-100"}`} />
+            <span className={`music-toggle__fill absolute inset-0 z-1 rounded-[0.4rem] bg-base-300 transition-transform duration-[350ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${isPlaying ? "translate-y-0" : "translate-y-full"}`} />
           </span>
-          <span className="music-toggle-inner">
-            <canvas ref={canvasRef} className="music-toggle-canvas" />
+          <span className="music-toggle-inner relative z-2 flex items-center justify-center">
+            <canvas ref={canvasRef} className="music-toggle-canvas block h-10 w-10" />
           </span>
         </button>
       </div>

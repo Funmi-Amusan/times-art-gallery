@@ -5,8 +5,6 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { useLenis } from "lenis/react";
 
-import "./Preloader.css";
-
 gsap.registerPlugin(useGSAP);
 
 export let isInitialLoad = true;
@@ -75,7 +73,7 @@ export default function Preloader() {
       for (let r = 0; r < rows; r++) {
         for (let c = 0; c < cols; c++) {
           const cell = document.createElement("div");
-          cell.className = "preloader-cell";
+          cell.className = "preloader-cell aspect-square bg-base-500";
           blocksEl.appendChild(cell);
           cells.push(cell);
         }
@@ -162,17 +160,17 @@ export default function Preloader() {
   if (!showPreloader) return null;
 
   return (
-    <div className="preloader" ref={wrapperRef}>
-      <div className="preloader-blocks" aria-hidden />
-      <div className="preloader-inner">
+    <div className="preloader fixed inset-0 z-[10000000] flex items-center justify-center bg-base-500 pointer-events-auto" ref={wrapperRef}>
+      <div className="preloader-blocks fixed left-1/2 top-1/2 z-0 grid h-max w-max -translate-x-1/2 -translate-y-1/2 pointer-events-none [grid-template-columns:repeat(var(--preloader-columns,12),var(--preloader-block-size,80px))] [grid-auto-rows:var(--preloader-block-size,80px)]" aria-hidden />
+      <div className="preloader-inner relative z-1 flex w-full items-center justify-center">
         <svg
-          className="preloader-svg"
+          className="preloader-svg invisible min-h-[50vh] w-full overflow-visible"
           viewBox="0 0 1440 500"
           preserveAspectRatio="xMidYMid slice"
           xmlns="http://www.w3.org/2000/svg"
         >
-          <path className="preloader-path-base" d={PATH} fill="none" />
-          <path className="preloader-path-fill" d={PATH} fill="none" />
+          <path className="preloader-path-base" d={PATH} fill="none" stroke="#242424" strokeWidth="1.5" strokeLinecap="butt" />
+          <path className="preloader-path-fill" d={PATH} fill="none" stroke="var(--color-base-300)" strokeWidth="2" strokeLinecap="butt" opacity="0" />
         </svg>
       </div>
     </div>

@@ -4,8 +4,6 @@ import { useEffect, useRef } from "react";
 import * as THREE from "three";
 import Copy from "@/components/Copy/Copy";
 
-import "./catalog.css";
-
 const images = [
   "/images/acrylic/img1.png",
   "/images/acrylic/img2.png",
@@ -379,22 +377,22 @@ export default function CatalogPage() {
   }, []);
 
   return (
-    <section className="catalog">
-      <canvas ref={catalogCanvasRef} className="catalog-canvas" />
+    <section className="catalog relative h-svh w-full overflow-hidden bg-base-400">
+      <canvas ref={catalogCanvasRef} className="catalog-canvas absolute inset-0 h-full w-full" />
 
-      <nav className="catalog-nav">
+      <nav className="catalog-nav pointer-events-none absolute bottom-0 left-1/2 z-10 flex w-full max-w-[2000px] -translate-x-1/2 justify-between p-6 max-[1000px]:items-center max-[1000px]:gap-3 max-[1000px]:p-4">
         <Copy variant="flicker" delay={0.85} animateOnScroll={false}>
-          <p className="mono sm">Public welcome · no appointment</p>
+          <p className="mono sm pointer-events-auto whitespace-nowrap font-dm-mono text-[clamp(0.55rem,1.75vw,0.75rem)] font-medium text-base-100 uppercase">Public welcome · no appointment</p>
         </Copy>
         <Copy variant="flicker" delay={0.85} animateOnScroll={false}>
-          <p className="mono sm">Season · 2026</p>
+          <p className="mono sm pointer-events-auto whitespace-nowrap font-dm-mono text-[clamp(0.55rem,1.75vw,0.75rem)] font-medium text-base-100 uppercase">Season · 2026</p>
         </Copy>
       </nav>
 
-      <div ref={catalogHeaderRef} className="catalog-header">
+      <div ref={catalogHeaderRef} className="catalog-header pointer-events-none absolute left-1/2 top-1/2 z-2 w-[calc(100%-2rem)] -translate-x-1/2 -translate-y-1/2 text-center [perspective:1000px] [transform-style:preserve-3d] [will-change:transform] transition-transform duration-500 ease-[cubic-bezier(0.215,0.61,0.355,1)] lg:w-auto">
         <Copy animateOnScroll={false} delay={0.65}>
-          <h1 className="subheader">The viewing room</h1>
-          <h1>Many works, one lineage</h1>
+          <h1 className="subheader font-bellefair text-[clamp(1.5rem,3.5vw,2.5rem)] leading-[0.75] italic normal-case text-base-100 lg:text-[clamp(4rem,5vw,5rem)]">The viewing room</h1>
+          <h1 className="font-palace text-[clamp(3rem,8vw,4rem)] leading-none tracking-[-0.03em] text-base-100 uppercase lg:text-[clamp(7.5rem,15vw,15rem)]">Many works, one lineage</h1>
         </Copy>
       </div>
     </section>
