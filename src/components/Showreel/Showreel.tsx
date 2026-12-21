@@ -17,7 +17,10 @@ export default function Showreel() {
   useGSAP(
     () => {
       const section = showreelRef.current;
-      const headers = gsap.utils.toArray(".showreel-header", section);
+      const headers = gsap.utils.toArray<HTMLElement>(
+        ".showreel-header",
+        section,
+      );
       const visual = section?.querySelector(".showreel-visual");
       const marqueeContainer = section?.querySelector(
         ".showreel-marquee-container",
@@ -99,7 +102,7 @@ export default function Showreel() {
         if (marqueeTrack) {
           const items = marqueeTrack.querySelectorAll("p");
           const singleSetCount = items.length / 2;
-          const trackGap = parseFloat(getComputedStyle(marqueeTrack).gap || 0);
+          const trackGap = parseFloat(getComputedStyle(marqueeTrack).gap || "0");
           let singleSetWidth = 0;
 
           for (let i = 0; i < singleSetCount; i++) {

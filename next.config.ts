@@ -1,5 +1,7 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  allowedDevOrigins: ["127.0.0.1"],
   images: {
     deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
@@ -10,6 +12,11 @@ const nextConfig = {
   compress: true,
   async redirects() {
     return [
+      {
+        source: "/catalog",
+        destination: "/viewing-room",
+        permanent: true,
+      },
       {
         source: "/transmit",
         destination: "/contact",

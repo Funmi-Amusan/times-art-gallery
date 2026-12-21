@@ -226,8 +226,8 @@ export default function TransmitPage() {
         <div className="container relative mx-auto flex h-full w-full max-w-[2000px] items-end p-3">
           <div className="transmit-hero-header absolute left-1/2 top-1/2 w-[90%] -translate-x-1/2 -translate-y-1/2 max-[1000px]:w-[calc(100%-2rem)]">
             <Copy animateOnScroll={false} delay={0.65}>
-              <h1 className="subheader translate-x-[-6rem] font-bellefair text-[clamp(2rem,4vw,6rem)] leading-[0.75] italic normal-case max-[1000px]:translate-x-0 max-[1000px]:text-[clamp(1.5rem,3.5vw,2.5rem)]">We are listening</h1>
-              <h1 className="text-center font-palace text-[clamp(3rem,8vw,4rem)] leading-[0.9] tracking-[-0.03em] uppercase lg:text-[clamp(7.5rem,15vw,15rem)]">Reach the gallery</h1>
+              <h1 className="subheader font-bellefair text-[clamp(2rem,4vw,6rem)] leading-[0.75] italic normal-case max-[1000px]:translate-x-0 max-[1000px]:text-[clamp(1.5rem,3.5vw,2.5rem)]">We are listening</h1>
+              <h1 className="text-center font-palace text-[clamp(3rem,8vw,4rem)] leading-[0.9] tracking-[-0.03em] uppercase lg:text-[clamp(5rem,10vw,8rem)]">Reach the gallery</h1>
             </Copy>
           </div>
           <div className="transmit-hero-footer mx-auto flex w-full justify-between p-3 max-[1000px]:items-center max-[1000px]:gap-3 max-[1000px]:p-4">

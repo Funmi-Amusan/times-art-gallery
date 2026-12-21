@@ -13,7 +13,7 @@ gsap.registerPlugin(useGSAP);
 const MENU_PRIMARY_LINKS = [
   { href: "/", label: "Home" },
   { href: "/collections", label: "The collection" },
-  { href: "/catalog", label: "Viewing room" },
+  { href: "/viewing-room", label: "Viewing room" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -154,7 +154,7 @@ export default function Menu({ isHidden = false }) {
         <div className="menu-rail flex flex-col gap-1.5 pointer-events-auto">
           <Link
             href="/"
-            className="menu-box menu-logo inline-flex h-[4.5rem] w-[4.5rem] items-center justify-center rounded-[0.35rem] bg-base-100"
+            className="menu-box menu-logo group/logo inline-flex h-[4rem] w-[4rem] items-center justify-center rounded-[0.35rem] bg-base-100"
             onClick={() => handleLinkClick("/")}
           >
             <Image
@@ -162,14 +162,14 @@ export default function Menu({ isHidden = false }) {
               alt="Home"
               width={24}
               height={24}
-              className="h-6 w-6"
+              className="h-6 w-6 group-hover/logo:animate-[spin_1000ms_ease-in-out_1] group-focus-visible/logo:animate-[spin_1000ms_ease-in-out_1]"
               unoptimized
             />
           </Link>
 
           <button
             type="button"
-            className="menu-box menu-toggle inline-flex h-48 w-[4.5rem] items-end justify-center rounded-[0.35rem] bg-base-100 pb-4 cursor-pointer"
+            className="menu-box menu-toggle inline-flex h-32 w-[4rem] items-end justify-center rounded-[0.35rem] bg-base-100 pb-4 cursor-pointer"
             onClick={handleToggle}
             aria-expanded={isOpen}
             aria-controls="main-menu-panel"

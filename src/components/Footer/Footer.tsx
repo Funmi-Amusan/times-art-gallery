@@ -20,7 +20,7 @@ const FOOTER_NAV_LEFT = [
 ];
 
 const FOOTER_NAV_RIGHT = [
-  { label: "Viewing room", href: "/catalog" },
+  { label: "Viewing room", href: "/viewing-room" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -111,16 +111,16 @@ export default function Footer() {
           <div className="footer-center flex flex-col items-center gap-8 max-[1000px]:gap-6">
             <div className="footer-brand text-center">
               <h1 className="subheader translate-x-[-2rem] font-bellefair text-[clamp(2rem,4vw,6rem)] leading-[0.75] italic normal-case max-[1000px]:translate-x-[-0.5em] max-[1000px]:text-[clamp(1.75rem,4vw,2.5rem)]">TIMES</h1>
-              <h1 className="font-palace text-[clamp(3rem,8vw,4rem)] leading-none tracking-[-0.03em] uppercase lg:text-[clamp(7.5rem,15vw,15rem)]">Art Gallery</h1>
+              <h1 className="font-palace text-[clamp(3rem,8vw,3rem)] leading-none tracking-[-0.03em] uppercase lg:text-[clamp(5rem,10vw,8rem)]">Art Gallery</h1>
             </div>
 
-            <div className="footer-newsletter flex w-full items-center overflow-hidden rounded-md bg-[#f2a90a] max-[1000px]:w-[min(100%,42rem)]">
+            <div className="footer-newsletter flex w-fit items-center overflow-hidden rounded-md bg-[#f2a90a] max-[1000px]:w-[min(100%,42rem)]">
               <input
                 type="email"
                 placeholder="Enter your email address"
-                className="footer-newsletter-input min-w-[300px] bg-transparent px-5 font-bellefair text-xl text-base-500 outline-none placeholder:text-base-500 placeholder:opacity-50 max-[1000px]:min-w-0 max-[1000px]:flex-1 max-[1000px]:text-base"
+                className="footer-newsletter-input min-w-[340px] bg-transparent px-6 font-bellefair text-xl text-base-500 outline-none placeholder:text-base-500 placeholder:opacity-50 max-[1000px]:w-auto max-[1000px]:min-w-0 max-[1000px]:flex-1 max-[1000px]:px-5 max-[1000px]:text-base"
               />
-              <button className="footer-newsletter-btn cursor-pointer border-0 bg-base-500 px-7 py-5 transition-colors duration-300 hover:bg-base-400 max-[1000px]:px-5 max-[1000px]:py-4">
+              <button className="footer-newsletter-btn cursor-pointer border-0 bg-base-500 px-7 py-4 transition-colors duration-300 hover:bg-base-400 max-[1000px]:px-5 max-[1000px]:py-4">
                 <p className="mono sm m-0 font-dm-mono text-[0.8rem] font-medium text-base-100 uppercase">Subscribe</p>
               </button>
             </div>

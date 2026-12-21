@@ -37,7 +37,7 @@ const services = [
   },
   {
     title: "Stewardship & conservation",
-    image: "/images/img7.jpg",
+    image: "/images/museum.png",
     alt: "Art stewardship and conservation process",
   },
 ];

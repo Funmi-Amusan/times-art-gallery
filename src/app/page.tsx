@@ -30,7 +30,7 @@ export default function Home() {
 
         <div className="container relative mx-auto flex h-full w-full max-w-[2000px] items-end p-3">
           <div className="hero-header absolute left-1/2 top-1/2 w-full -translate-x-1/2 -translate-y-1/2 px-3 text-center text-base-300 lg:w-auto lg:px-0">
-            <h1 className="subheader mb-[-0.25em] translate-x-[-0.5em] font-bellefair text-[4.75vw] leading-[0.75] italic normal-case lg:translate-x-[-5rem] lg:translate-y-2 lg:text-[clamp(4rem,5vw,5rem)] max-[999px]:text-[4.75vw]">TIMES</h1>
+            <h1 className="subheader mb-[0.05em] translate-x-[-0.5em] font-bellefair text-[4.75vw] leading-[0.75] italic normal-case lg:translate-x-[-5rem] lg:translate-y-2 lg:text-[clamp(4rem,5vw,5rem)] max-[999px]:text-[4.75vw]">TIMES</h1>
             <h1 className="hero-title-main flex flex-nowrap items-baseline justify-center gap-[0.1em] font-palace text-[9.5vw] leading-none tracking-[-0.03em] uppercase lg:gap-[0.15em] lg:text-[clamp(7.5rem,15vw,15rem)]">
               <span>Art</span>
               <span>Gallery</span>

@@ -132,7 +132,7 @@ export default function MusicToggle({ isHidden = false }) {
       <div className={`music-toggle-container fixed left-1/2 top-0 z-20 h-svh w-full max-w-[2000px] -translate-x-1/2 pointer-events-none [will-change:opacity,transform] transition-[opacity,transform] duration-250 ease-in-out ${isHidden ? "translate-y-[-1rem] opacity-0" : ""}`}>
         <button
           type="button"
-          className={`music-toggle group/music-toggle absolute right-6 top-6 z-20 inline-flex h-[4.5rem] w-[4.5rem] items-center justify-center overflow-hidden rounded-[0.4rem] bg-transparent p-0 text-base-500 pointer-events-auto outline-none transition-colors duration-300 ${isPlaying ? "text-base-500" : ""}`}
+          className={`music-toggle group/music-toggle absolute right-6 top-6 z-20 inline-flex h-[4rem] w-[4rem] items-center justify-center overflow-hidden rounded-[0.4rem] bg-transparent p-0 text-base-500 pointer-events-auto outline-none transition-colors duration-300 ${isPlaying ? "text-base-500" : ""}`}
           onClick={handleToggle}
           aria-pressed={isPlaying}
           aria-label={isPlaying ? "Mute music" : "Play music"}

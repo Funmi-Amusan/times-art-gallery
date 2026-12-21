@@ -9,18 +9,18 @@ import MusicToggle from "./components/MusicToggle/MusicToggle";
 import TransitionProvider from "./providers/TransitionProvider";
 
 const MOBILE_BREAKPOINT = 1000;
-const FOOTER_EXCLUDED_ROUTES = ["/catalog", "/collections"];
+const FOOTER_EXCLUDED_ROUTES = ["/catalog", "/viewing-room", "/collections"];
 
 const LENIS_EASING = (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t));
 
 const LENIS_SHARED = {
   easing: LENIS_EASING,
-  direction: "vertical",
-  gestureDirection: "vertical",
+  direction: "vertical" as const,
+  gestureDirection: "vertical" as const,
   smooth: true,
   infinite: false,
   wheelMultiplier: 1,
-  orientation: "vertical",
+  orientation: "vertical" as const,
   smoothWheel: true,
   syncTouch: true,
 };

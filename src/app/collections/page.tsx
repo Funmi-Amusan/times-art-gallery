@@ -60,10 +60,10 @@ function preloadImages(sources) {
 
 function ChroniclesTitleLink({ href, title, collection }) {
   return (
-    <Link href={href} className="chronicles-title-link relative z-2 inline-block w-fit cursor-pointer text-inherit no-underline">
+    <Link href={href} className="chronicles-title-link group/chronicles-link pointer-events-auto relative z-2 inline-block w-fit cursor-pointer text-inherit no-underline">
       <h1 className="font-palace text-[clamp(4rem,8vw,8rem)] leading-none tracking-[-0.03em] uppercase">{title}</h1>
-      <span className="chronicles-explore-cta mt-4 inline-flex items-center gap-2 rounded-[9px] border border-base-300 bg-[rgba(15,15,15,0.7)] px-[0.9rem] py-[0.65rem] font-dm-mono text-[0.75rem] font-medium tracking-[0.04em] text-base-300 uppercase transition-colors duration-250 hover:bg-base-300 hover:text-base-500 hover:[text-shadow:none] focus-visible:bg-base-300 focus-visible:text-base-500">
-        Explore the collection <span aria-hidden="true">→</span>
+      <span className="chronicles-explore-cta relative isolate mt-4 inline-flex overflow-hidden rounded-[9px] border border-base-300 bg-[rgba(15,15,15,0.7)] px-[0.9rem] py-[0.65rem] font-dm-mono text-[0.75rem] font-medium tracking-[0.04em] text-base-300 uppercase before:absolute before:inset-0 before:z-0 before:translate-y-full before:bg-base-300 before:transition-transform before:duration-[350ms] before:ease-[cubic-bezier(0.22,1,0.36,1)] before:content-[''] group-hover/chronicles-link:before:translate-y-0 group-focus-visible/chronicles-link:before:translate-y-0 group-hover/chronicles-link:text-base-500 group-focus-visible/chronicles-link:text-base-500 group-hover/chronicles-link:[text-shadow:none] group-focus-visible/chronicles-link:[text-shadow:none] transition-colors duration-250">
+        <span className="relative z-1 inline-flex items-center gap-2">Explore the collection <span aria-hidden="true">→</span></span>
       </span>
     </Link>
   );
