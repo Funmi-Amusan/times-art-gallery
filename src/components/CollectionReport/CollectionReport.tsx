@@ -27,7 +27,7 @@ const REPORT_CLOCK_SIZE = 600;
 /**
  * @param {{ variant: string }} props
  */
-export default function FieldReport({ variant }) {
+export default function CollectionReport({ variant }) {
   const config = getReportVariant(variant);
   const { hero, discovery, current, layers, dataBlocks } = config;
 

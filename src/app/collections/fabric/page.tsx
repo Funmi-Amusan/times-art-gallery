@@ -1,4 +1,4 @@
-import FieldReport from "@/components/FieldReport/FieldReport";
+import CollectionReport from "@/components/CollectionReport/CollectionReport";
 
 export const metadata = {
   title: "Fabric | In focus | TIMES Art Gallery",
@@ -7,5 +7,5 @@ export const metadata = {
 };
 
 export default function FabricReportPage() {
-  return <FieldReport variant="fabric" />;
+  return <CollectionReport variant="fabric" />;
 }

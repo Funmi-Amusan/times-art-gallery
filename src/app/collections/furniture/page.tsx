@@ -1,4 +1,4 @@
-import FieldReport from "@/components/FieldReport/FieldReport";
+import CollectionReport from "@/components/CollectionReport/CollectionReport";
 
 export const metadata = {
   title: "Furniture | In focus | TIMES Art Gallery",
@@ -7,5 +7,5 @@ export const metadata = {
 };
 
 export default function FurnitureReportPage() {
-  return <FieldReport variant="furniture" />;
+  return <CollectionReport variant="furniture" />;
 }
